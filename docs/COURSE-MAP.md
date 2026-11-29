@@ -88,4 +88,4 @@ flowchart TB
 | `~$*.docx`、`~WRL*.tmp`、`*.tmp` | 2 檔 | 約 5.2 MB | Word 鎖定／損毀暫存檔 |
 | `desktop.ini` | 1 檔 | <1 KB | Windows 資料夾中繼資料檔 |
 
-> 完整排除規則見 [../.gitignore](../.gitignore)，政策說明見 [README 第 7 節](../README.md#7-版控与档案政策)。
+> 完整排除規則見 [../.gitignore](../.gitignore)，政策說明見 [README 第 7 節](../README.md#7-版控與檔案政策)。
