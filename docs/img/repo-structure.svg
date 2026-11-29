@@ -14,7 +14,7 @@
 
   <rect x="40" y="96" width="1040" height="72" rx="12" fill="#1e40af"/>
   <text x="60" y="126" fill="#fff" font-size="19" font-weight="bold">GitHub Repository</text>
-  <text x="60" y="152" fill="#dbeafe" font-size="14">25 個教材檔案 + 8 個說明檔案 · 約 148 MB · 單一 main 分支</text>
+  <text x="60" y="152" fill="#dbeafe" font-size="14">25 個教材檔案 + 15 個說明/設定檔案 · 約 148 MB · 單一 main 分支</text>
 
   <path d="M560 168 L560 210" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
   <path d="M280 210 L840 210" stroke="#475569" stroke-width="2"/>

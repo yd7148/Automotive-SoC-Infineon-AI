@@ -25,17 +25,17 @@
 ```mermaid
 flowchart LR
     subgraph P0["課前準備｜健行 Day1"]
-        A0["板卡介绍<br/>KIT_PSE84_AI"]
+        A0["板卡介紹<br/>KIT_PSE84_AI"]
         A1["Win11 智慧型應用程式<br/>管理關閉"]
         A2["ModusToolbox 1.7.1<br/>安裝與修復"]
     end
-    subgraph P1["Class 01｜11-21／22 环境建立"]
-        B1[" ModusToolbox 1.8.0<br/>Launcher Service 修复"]
+    subgraph P1["Class 01｜11-21／22 環境建立"]
+        B1[" ModusToolbox 1.8.0<br/>Launcher Service 修復"]
         B2["Eclipse mtw 工作區<br/>BSP 與 Code Example"]
-        B3["Blinky<br/>Cy_GPIO_Inv / 延迟"]
+        B3["Blinky<br/>Cy_GPIO_Inv / 延遲"]
     end
-    subgraph P2["Class 02｜11-22／29 进阶实作"]
-        C1["Edge AI 观念<br/>DEEPCRAFT / TFLM"]
+    subgraph P2["Class 02｜11-22／29 進階實作"]
+        C1["Edge AI 觀念<br/>DEEPCRAFT / TFLM"]
         C2["VS Code<br/>Cortex-Debug / clangd"]
         C3["GPIO 與按鈕<br/>LED1~3 / SW1"]
     end
@@ -50,16 +50,16 @@ flowchart TB
     REPO --> DOC["README.md / docs/<br/>索引、地圖、解析與推送紀錄"]
 
     JX --> JX1["day1.docx<br/>課程連結與工具清單"]
-    JX --> JX2["KIT_PSE84_AI 两份 PDF<br/>Quick Start / User Guide"]
+    JX --> JX2["KIT_PSE84_AI 兩份 PDF<br/>Quick Start / User Guide"]
     JX --> JX3["00-軟體<br/>MTB 1.7.1 安裝包"]
     JX --> JX4["關閉Win11智慧型應用程式管理<br/>5 張操作截圖"]
 
-    C1 --> C11["Class01 笔记 docx<br/>含 error 991533 修复纪实"]
-    C1 --> C12["21-Backup<br/>Launcher 设定备份"]
+    C1 --> C11["Class01 筆記 docx<br/>含 error 991533 修復紀實"]
+    C1 --> C12["21-Backup<br/>Launcher 設定備份"]
     C1 --> C13["MTB 1.8.0 安裝包"]
 
-    C2 --> C21["Class02 笔记 docx<br/>TFLM / 按钮 / LED"]
-    C2 --> C22["21-Backup<br/>Launcher 设定备份"]
+    C2 --> C21["Class02 筆記 docx<br/>TFLM / 按鈕 / LED"]
+    C2 --> C22["21-Backup<br/>Launcher 設定備份"]
     C2 --> C23["MTB 1.8.0 安裝包"]
 ```
 
@@ -69,13 +69,13 @@ flowchart TB
 
 ---
 
-## 2. 目录结构
+## 2. 目錄結構
 
 ```text
 Automotive-SoC-Infineon-AI/
 ├─ 2026-健行-infineon-edgeAI/
-│  ├─ README.md                     # 本资料夹导览
-│  ├─ day1/                         # day1.docx + KIT_PSE84_AI 两份 PDF
+│  ├─ README.md                     # 本資料夾導覽
+│  ├─ day1/                         # day1.docx + KIT_PSE84_AI 兩份 PDF
 │  ├─ 00-軟體/                      # ModusToolbox 1.7.1 安裝包
 │  ├─ 關閉Win11智慧型應用程式管理/    # 0.png ~ 4.png
 │  └─ FFD51C87....jpg

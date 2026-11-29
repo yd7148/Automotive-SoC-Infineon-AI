@@ -80,21 +80,27 @@ git push -u origin main
 
 | 檢查項 | 方法 | 結果 |
 | --- | --- | --- |
-| 本機 HEAD | `git rev-parse HEAD` | 待填 |
-| 遠端 HEAD | `git ls-remote origin main` | 待填 |
-| 兩者一致 | 比對上面兩個 hash | 待填 |
-| 工作區乾淨 | `git status --short --branch` | 待填 |
-| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | 待填 |
-| 遠端 README | GitHub Raw / API 抓取 | 待填 |
-| SVG 可讀 | GitHub Raw 抓取並檢查 `<svg` 開頭 | 待填 |
-| API 回傳 | `gh api repos/yd7148/Automotive-SoC-Infineon-AI` | 待填 |
+| 本機 HEAD | `git rev-parse HEAD` | `0f2057fc559e7abf4ab329cb88ec039c47668a4a` |
+| 遠端 HEAD | `git ls-remote origin main` | `0f2057fc559e7abf4ab329cb88ec039c47668a4a` |
+| 兩者一致 | 比對上面兩個 hash | ✅ 一致 |
+| 工作區乾淨 | `git status --short --branch` | ✅ `## main`，無修改 |
+| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ 40 檔（25 教材 + 13 說明 + LICENSE + .gitignore） |
+| 遠端 README | GitHub Raw 抓取 | ✅ 可讀，繁中與 Mermaid 區塊完整 |
+| SVG 可讀 | GitHub Raw 抓取 | ✅ `repo-structure.svg`、`setup-repair-flow.svg` 皆以 `<svg` 開頭且內容完整 |
+| API 回傳 | `https://api.github.com/repos/yd7148/Automotive-SoC-Infineon-AI` | ✅ `full_name=yd7148/Automotive-SoC-Infineon-AI`、`default_branch=main`、`pushed_at=2026-11-29T08:03:20Z` |
 
 ---
 
 ## 6. 驗證紀錄
 
-> 推送完成後填寫：實際 commit hash、遠端 hash、檔案數、大小與截圖／輸出摘要。
+- **推送結果**：`8f1df13..0f2057f  main -> main`（fast-forward）。遠端原本有 GitHub 自動建立的初始提交（`LICENSE`、`README.md`），先 `fetch`，再以 `commit-tree` 將教材樹接到該提交之後，保留原有 LICENSE 並避免 rebase 時的檔案鎖定問題。
+- **歷史**：`0f2057f` ← `8f1df13`（線性，兩個提交）。
+- **內容**：40 檔；教材 25 檔／約 147.9 MB，說明文件 13 檔（README、3 份 `docs/*.md`、6 張 SVG、3 份資料夾 README），另含 `.gitignore` 與遠端帶來的 `LICENSE`。
+- **排除**：815 檔 Eclipse 工作區快取／Word 暫存檔／`desktop.ini`，約 149.7 MB，未進版控。
+- **抽驗**：遠端 Raw README 與兩張 SVG 都已實際抓取並確認內容；本機與遠端 commit hash 完全相同。
+
+> 附註：Word 仍開啟 `Class02` 的筆記檔，rebase 時曾因檔案鎖定失敗；已用 soft reset 與 `checkout-index` 逐一還原工作區，最終檔案完整且未遺失。
 
 ---
 
-*最後更新：2026-11-29*
+*最後更新：2026-11-29（完成首次推送與雙重驗證）*
