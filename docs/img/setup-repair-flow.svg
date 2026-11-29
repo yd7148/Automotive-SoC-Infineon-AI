@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#dc2626"/></marker></defs>
+  <rect width="1120" height="470" fill="#fff7f7"/>
+  <text x="36" y="44" fill="#0f172a" font-size="23" font-weight="bold">error 991533｜Launcher Service 修復流程</text>
+  <text x="36" y="72" fill="#991b1b" font-size="14">真實故障紀錄：自我更新 2.7.8 → 3.0.8 後，登錄說「已安裝」但服務檔案消失</text>
+
+  <g fill="#fff" stroke="#f87171" stroke-width="2">
+    <rect x="36" y="110" width="200" height="80" rx="10"/>
+    <rect x="280" y="110" width="200" height="80" rx="10"/>
+    <rect x="524" y="110" width="200" height="80" rx="10"/>
+    <rect x="768" y="110" width="180" height="80" rx="10"/>
+  </g>
+  <g fill="#991b1b" font-size="14" font-weight="bold">
+    <text x="52" y="140">1 觀察</text><text x="296" y="140">2 查 log</text>
+    <text x="540" y="140">3 比對</text><text x="784" y="140">4 排除</text>
+  </g>
+  <g fill="#475569" font-size="12">
+    <text x="52" y="164">Setup GUI 報錯</text><text x="296" y="164">exec file not exist</text>
+    <text x="540" y="164">登錄 vs 實際檔案</text><text x="784" y="164">MD5 與官方一致</text>
+    <text x="52" y="182">778 / 991533</text><text x="296" y="182">更新 log 回報成功</text>
+    <text x="540" y="182">exe 全數消失</text><text x="784" y="182">非防毒隔離</text>
+  </g>
+  <g stroke="#dc2626" stroke-width="2" marker-end="url(#ar)">
+    <path d="M236 150 L276 150"/><path d="M480 150 L520 150"/><path d="M724 150 L764 150"/><path d="M948 150 L976 150 L976 226"/>
+  </g>
+
+  <rect x="36" y="246" width="1048" height="120" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="56" y="276" fill="#1e3a8a" font-size="16" font-weight="bold">5 處置（務必依序）</text>
+  <text x="56" y="304" fill="#334155" font-size="14">① 備份 uninstall 登錄鍵 → backup/LauncherService-Uninstall-3.0.8.reg</text>
+  <text x="56" y="328" fill="#334155" font-size="14">② 刪除無效登錄鍵解除同版本鎖定　③ 執行官方 3.0.8 installer（Inno Setup 必須實際解包，不是複製改名）</text>
+  <text x="56" y="352" fill="#334155" font-size="14">④ 重啟 ModusToolbox Setup</text>
+
+  <rect x="190" y="394" width="740" height="56" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="560" y="416" fill="#065f46" font-size="15" font-weight="bold" text-anchor="middle">6 驗證：服務監聽 127.0.0.1:60000 · GUI 顯示 Login · 無 launcher 錯誤</text>
+  <text x="560" y="438" fill="#065f46" font-size="13" text-anchor="middle">殘留：舊錯誤視窗因 shell 未提權無法終止，不影響功能（可管理員 taskkill）</text>
+</svg>

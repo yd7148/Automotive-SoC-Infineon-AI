@@ -1,0 +1,13 @@
+    {
+  "clientId": "toolbox",
+  "clientIdMfa": "toolbox_MFA",
+  "scopes": [
+    "openid", "profile", "email", "address", "ifxScope"
+  ],
+  "redirectUrl": "http://localhost:45210/infineon-toolbox/oidc/callback",
+  "authorizationEndpoint": "https://sso.infineon.com/as/authorization.oauth2",
+  "tokenEndpoint": "https://sso.infineon.com/as/token.oauth2",
+  "deviceAuthorizationEndpoint": "https://sso.infineon.com/as/device_authz.oauth2",
+  "revokeUrl": "https://sso.infineon.com/as/revoke_token.oauth2"
+}
+

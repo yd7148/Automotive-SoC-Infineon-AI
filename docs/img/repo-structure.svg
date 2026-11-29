@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="560" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1120" height="64" fill="url(#head)"/>
+  <text x="32" y="41" fill="#fff" font-size="24" font-weight="bold">Automotive-SoC-Infineon-AI｜倉庫結構</text>
+  <text x="1088" y="41" fill="#bfdbfe" font-size="14" text-anchor="end">yd7148 · main · 2026-11-29</text>
+
+  <rect x="40" y="96" width="1040" height="72" rx="12" fill="#1e40af"/>
+  <text x="60" y="126" fill="#fff" font-size="19" font-weight="bold">GitHub Repository</text>
+  <text x="60" y="152" fill="#dbeafe" font-size="14">25 個教材檔案 + 8 個說明檔案 · 約 148 MB · 單一 main 分支</text>
+
+  <path d="M560 168 L560 210" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M280 210 L840 210" stroke="#475569" stroke-width="2"/>
+  <path d="M280 210 L280 238 M560 210 L560 238 M840 210 L840 238" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="244" width="300" height="230" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="60" y="244" width="300" height="38" rx="10" fill="#dbeafe"/>
+  <text x="76" y="270" fill="#1e3a8a" font-size="16" font-weight="bold">2026-健行-infineon-edgeAI</text>
+  <text x="76" y="310" fill="#334155" font-size="14">day1.docx · 上課連結與工具清單</text>
+  <text x="76" y="338" fill="#334155" font-size="14">KIT_PSE84_AI quick start PDF</text>
+  <text x="76" y="366" fill="#334155" font-size="14">KIT_PSE84_AI user guide PDF</text>
+  <text x="76" y="394" fill="#334155" font-size="14">00-軟體 / MTB 1.7.1 安裝檔</text>
+  <text x="76" y="422" fill="#334155" font-size="14">關閉Win11... / 0.png ~ 4.png</text>
+
+  <rect x="410" y="244" width="300" height="230" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="410" y="244" width="300" height="38" rx="10" fill="#dbeafe"/>
+  <text x="426" y="270" fill="#1e3a8a" font-size="16" font-weight="bold">Class01-2026-11-22</text>
+  <text x="426" y="310" fill="#334155" font-size="14">Class01 筆記 docx（含 991533 修復）</text>
+  <text x="426" y="338" fill="#334155" font-size="14">Day1-2026-11-21.docx</text>
+  <text x="426" y="366" fill="#334155" font-size="14">21-Backup / Launcher 設定快照</text>
+  <text x="426" y="394" fill="#334155" font-size="14">MTB 1.8.0 安裝檔</text>
+  <text x="426" y="422" fill="#334155" font-size="14">Agenda / 議程圖片</text>
+
+  <rect x="760" y="244" width="300" height="230" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="760" y="244" width="300" height="38" rx="10" fill="#dbeafe"/>
+  <text x="776" y="270" fill="#1e3a8a" font-size="16" font-weight="bold">Class02-2026-11-29</text>
+  <text x="776" y="310" fill="#334155" font-size="14">Class02 筆記 docx（GPIO / SW1）</text>
+  <text x="776" y="338" fill="#334155" font-size="14">@2026-11-29 新增段落</text>
+  <text x="776" y="366" fill="#334155" font-size="14">21-Backup / Launcher 設定快照</text>
+  <text x="776" y="394" fill="#334155" font-size="14">MTB 1.8.0 安裝檔（重複快照）</text>
+  <text x="776" y="422" fill="#334155" font-size="14">Jetson nano 講義連結</text>
+
+  <rect x="210" y="500" width="700" height="42" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="230" y="527" fill="#065f46" font-size="15" font-weight="bold">docs/：README · COURSE-MAP · REPO-ANALYSIS · PUSH-RECORD · img/ 六張 SVG · 各資料夾 README</text>
+</svg>

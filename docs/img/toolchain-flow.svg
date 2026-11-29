@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1120" height="470" fill="#f8fafc"/>
+  <text x="36" y="44" fill="#0f172a" font-size="23" font-weight="bold">開發工具鏈與環境修復流程</text>
+  <text x="36" y="72" fill="#475569" font-size="14">由本機環境到 KIT_PSE84_AI 燒錄驗證</text>
+
+  <g fill="#fff" stroke="#3b82f6" stroke-width="2">
+    <rect x="36" y="110" width="180" height="72" rx="10"/>
+    <rect x="268" y="110" width="180" height="72" rx="10"/>
+    <rect x="500" y="110" width="180" height="72" rx="10"/>
+    <rect x="732" y="110" width="180" height="72" rx="10"/>
+    <rect x="920" y="110" width="164" height="72" rx="10"/>
+  </g>
+  <g fill="#1e3a8a" font-size="15" font-weight="bold">
+    <text x="52" y="140">Win11 前置</text><text x="284" y="140">MTB 安裝</text>
+    <text x="516" y="140">Launcher 服務</text><text x="748" y="140">IDE 建置</text>
+    <text x="936" y="140">燒錄驗證</text>
+  </g>
+  <g fill="#475569" font-size="12">
+    <text x="52" y="162">關閉智慧型應用程式</text><text x="284" y="162">1.7.1 / 1.8.0 exe</text>
+    <text x="516" y="162">127.0.0.1:60000</text><text x="748" y="162">mtw / VS Code</text>
+    <text x="936" y="162">KitProg3</text>
+  </g>
+  <g stroke="#475569" stroke-width="2" marker-end="url(#ar)">
+    <path d="M216 146 L264 146"/><path d="M448 146 L496 146"/>
+    <path d="M680 146 L728 146"/><path d="M912 146 L916 146"/>
+  </g>
+
+  <rect x="36" y="222" width="1048" height="112" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+  <text x="56" y="252" fill="#9a3412" font-size="17" font-weight="bold">異常分支：error 991533</text>
+  <text x="56" y="280" fill="#7c2d12" font-size="14">登錄標記 3.0.8 已安裝 · 但 idc/itb-launcher-service.exe 消失 · CreateProcess failed (code 2)</text>
+  <text x="56" y="308" fill="#7c2d12" font-size="14">處置：備份 uninstall 登錄鍵 → 刪除無效鍵 → 重跑官方 3.0.8 installer → 重啟 Setup → 服務恢復監聽</text>
+
+  <rect x="36" y="366" width="1048" height="76" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="56" y="396" fill="#065f46" font-size="16" font-weight="bold">Code Example：Blinky</text>
+  <text x="56" y="422" fill="#065f46" font-size="14">CYBSP_USER_LED1_PORT / PIN7 · BLINKY_LED_DELAY_MSEC = 100U · Cy_GPIO_Inv() · Cy_SysLib_Delay()</text>
+</svg>

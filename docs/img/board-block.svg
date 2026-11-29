@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <rect width="1080" height="540" fill="#f8fafc"/>
+  <text x="36" y="44" fill="#0f172a" font-size="23" font-weight="bold">KIT_PSE84_AI 功能區塊圖</text>
+  <text x="36" y="72" fill="#475569" font-size="14">資料來源：Infineon KIT_PSE84_AI BSP 官方文件 · PSE846GPS2DBZC4A</text>
+
+  <rect x="330" y="120" width="420" height="130" rx="14" fill="#1e3a8a"/>
+  <text x="540" y="160" fill="#fff" font-size="20" font-weight="bold" text-anchor="middle">PSoC™ Edge E84 MCU</text>
+  <text x="540" y="190" fill="#bfdbfe" font-size="15" text-anchor="middle">CM33（安全／非安全）＋ CM55（AI 推論）</text>
+  <text x="540" y="218" fill="#bfdbfe" font-size="14" text-anchor="middle">RRAM / SRAM · ITCM / DTCM · SoCMem</text>
+
+  <g fill="#fff" stroke="#3b82f6" stroke-width="2">
+    <rect x="36" y="110" width="240" height="70" rx="10"/>
+    <rect x="36" y="196" width="240" height="70" rx="10"/>
+    <rect x="36" y="282" width="240" height="70" rx="10"/>
+    <rect x="804" y="110" width="240" height="70" rx="10"/>
+    <rect x="804" y="196" width="240" height="70" rx="10"/>
+    <rect x="804" y="282" width="240" height="70" rx="10"/>
+  </g>
+  <g fill="#1e3a8a" font-size="15" font-weight="bold">
+    <text x="52" y="140">記憶體</text><text x="52" y="226">無線通訊</text><text x="52" y="312">感測器</text>
+    <text x="820" y="140">程式與除錯</text><text x="820" y="226">使用者介面</text><text x="820" y="312">擴充介面</text>
+  </g>
+  <g fill="#475569" font-size="13">
+    <text x="52" y="164">512-Mbit QSPI Flash</text><text x="52" y="250">LBEE5HY2FY Wi-Fi / BT</text><text x="52" y="336">IMU／磁力／氣壓／濕度</text>
+    <text x="820" y="164">KitProg3 板載燒錄器</text><text x="820" y="250">LED1~3 · SW1 (P7[0])</text><text x="820" y="336">R-Pi MIPI-DSI · USB-C</text>
+    <text x="52" y="184">128-Mbit Octal RAM</text><text x="52" y="270">天線與連線</text><text x="52" y="356">雷達 · 類比／數位麥克風</text>
+    <text x="820" y="184">SMIF CBUS / SBUS</text><text x="820" y="270">SW1 經 1KΩ 下拉</text><text x="820" y="356">Expansion IO · 1.8/3.3V</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2">
+    <path d="M276 145 L326 160"/><path d="M276 231 L326 180"/>
+    <path d="M276 317 L326 210"/><path d="M804 145 L754 160"/>
+    <path d="M804 231 L754 180"/><path d="M804 317 L754 210"/>
+  </g>
+
+  <rect x="250" y="292" width="580" height="58" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="540" y="318" fill="#065f46" font-size="15" font-weight="bold" text-anchor="middle">課堂 GPIO 範例：Cy_GPIO_Inv(CYBSP_USER_LED1_PORT, CYBSP_USER_LED1_PIN)</text>
+  <text x="540" y="340" fill="#065f46" font-size="13" text-anchor="middle">BLINKY_LED_DELAY_MSEC = 100U · Cy_SysLib_Delay() · SW1 讀取</text>
+
+  <rect x="250" y="382" width="580" height="82" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="270" y="410" fill="#1e40af" font-size="15" font-weight="bold">記憶體別名（CBUS 唯讀較快 / SBUS 可讀寫較慢）</text>
+  <text x="270" y="438" fill="#334155" font-size="13">CBUS non-secure 0x08000000　·　SBUS non-secure 0x60000000</text>
+  <text x="270" y="458" fill="#334155" font-size="13">CBUS secure 0x18000000　·　SBUS secure 0x70000000</text>
+</svg>
