@@ -61,7 +61,16 @@ gh auth setup-git
 | --- | --- |
 | 新增 | `docs/VIDEO-INDEX.md`（影片總表與查證方式）、`docs/img/video-map.svg`（影片對應圖） |
 | 修改 | 根 `README.md`、`Class01/02/03/README.md`、`code/README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`：加入播放清單 `PLQQS_pMMWPng` 與 5 支影片連結 |
-| 最終合計 | **357 檔／約 289 MB**，`docs/img/` 共 10 張 SVG，Mermaid 區塊 19 個 |
+| 第三次推送後合計 | **357 檔／約 289 MB**，`docs/img/` 共 10 張 SVG，Mermaid 區塊 19 個 |
+
+### 3.2 第四次推送：Class03 筆記更新（2026-12-06）
+
+| 變更 | 內容 |
+| --- | --- |
+| 修改 | `Class03-2026-12-06.docx` 由 6.66 MB 增至 8.18 MB（7.80 MiB），新增 ADC 觀念、取樣率、軟體濾波、Autonomous Analog SAR ADC、DAC 與 UART 收發範例 |
+| 新增 | `docs/img/adc-dac-uart-flow.svg`（第 11 張 SVG） |
+| 修改 | 根 `README.md`、`Class03/README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`（新增 6.3 節） |
+| 最終合計 | **358 檔／約 290 MB**，`docs/img/` 共 11 張 SVG，Mermaid 區塊 20 個 |
 
 單檔最大 40.64 MB < GitHub 100 MB 硬上限，無需 Git LFS。
 
@@ -94,7 +103,7 @@ git push origin main
 - `.gitignore` 新增 `**/build/`、`*.o`、`*.d`、`*.rsp`、`*.elf`、`*.hex`、`*.map`、`*.pyc`，並保留原有 `**/.metadata/`、`~$*`、`desktop.ini` 等規則。
 - `git add -A --dry-run` 顯示 323 新增、11 移除（Git 合併後為 7 刪除 + 4 重命名）。
 - 追蹤檔案中沒有 Eclipse 快取、Word 暫存檔或 `build/` 產物。
-- 9 份文件的 Mermaid 程式碼區塊成對（共 19 個區塊）、10 張 SVG 全部通過 XML 解析、Markdown 內部連結無無效目標。
+- 9 份文件的 Mermaid 程式碼區塊成對（共 20 個區塊）、11 張 SVG 全部通過 XML 解析、Markdown 內部連結無無效目標。
 
 ---
 
@@ -106,11 +115,11 @@ git push origin main
 | 遠端 HEAD | `git ls-remote origin main` | ✅ `7e3d99f66220e1d090f2234698e6e6e513e20fe3` |
 | 兩者一致 | 比對上面兩個 hash | ✅ 一致 |
 | 工作區乾淨 | `git status --short --branch` | ✅ `## main`，無修改 |
-| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ 第二次推送 **355 檔**；第三次推送 **357 檔**（10 張 SVG、19 份 Markdown） |
+| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ 第二次 **355 檔**；第三次 **357 檔**；第四次 **358 檔**（11 張 SVG、19 份 Markdown） |
 | 遠端 README | GitHub Raw 抓取 | ✅ 可讀，繁中、三個 Mermaid 區塊完整 |
 | SVG 可讀 | GitHub Raw 抓取 `reorg-map.svg` | ✅ 以 `<svg` 開頭且完整（9 張皆通過本機 XML 解析） |
 | API 回傳 | `https://api.github.com/repos/yd7148/Automotive-SoC-Infineon-AI` | ✅ `full_name=yd7148/Automotive-SoC-Infineon-AI`、`default_branch=main`、`pushed_at=2026-12-06T01:48:24Z` |
-| Mermaid 區塊 | `grep -c mermaid` 檢查九份文件 | ✅ README 4、REPO-ANALYSIS 9、其餘七份各 1，合計 19 |
+| Mermaid 區塊 | `grep -c mermaid` 檢查九份文件 | ✅ README 4、REPO-ANALYSIS 10、其餘七份各 1，合計 20 |
 | 大型檔案完整性 | `Get-FileHash` 三份 1.8.0 安裝檔 | ✅ SHA256 前 16 碼皆 `D9D9E752EC82A563` |
 
 ---
@@ -131,6 +140,13 @@ git push origin main
 - **Raw 抽驗**：`docs/VIDEO-INDEX.md` 與 `Class03-2026-12-06/README.md` 已由 GitHub Raw 實際抓取，確認播放清單、5 支影片 ID 與「2 部無法播放」狀態如實呈現。
 - **查證來源**：播放清單以瀏覽器讀取頁面文字（`3 部影片・已隱藏 2 部無法播放的影片`）；影片標題與作者以 YouTube oEmbed 驗證；每日直播 ID 由三份筆記交叉確認。
 
+### 第四次推送（Class03 筆記更新）
+
+- **內容提交**：`c96eb2ed48c71d0ea103b8c8f219525a52a8c76a`，推送輸出 `a3db5b4..c96eb2e  main -> main`（fast-forward）。
+- **同步檢驗**：本機／遠端 HEAD 皆為 `c96eb2e`，工作區 clean；`git ls-tree -r --name-only origin/main` 回傳 **358 檔**，其中 `docs/img/*.svg` 11 張、`*.md` 19 份；Class03 DOCX blob 為 `e1d3d211685906b2cc9836781c88ff171d00661c`。
+- **Raw 抽驗**：`Class03-2026-12-06/README.md` 與 `docs/img/adc-dac-uart-flow.svg` 已由 GitHub Raw 抓取確認內容完整。
+- **內容查證**：以 DOCX XML 解析比對新舊文字，確認新增段落包含 ADC 公式、12-bit 範圍、SPS、16 點平均、`FILTER_SIZE=8` 移動平均、`Cy_AutAnalog_*` 與 `setvbuf/getchar/printf` 的 UART 收發範例。
+
 ---
 
 ## 7. 注意事項
@@ -141,4 +157,4 @@ git push origin main
 
 ---
 
-*最後更新：2026-12-06（完成第三次推送與完成後檢驗：357 檔、本機／遠端 HEAD 一致、影片已整合至各堂 README）*
+*最後更新：2026-12-06（完成第四次推送與完成後檢驗：358 檔、本機／遠端 HEAD 一致、Class03 ADC／DAC／UART 已解析入庫）*

@@ -65,5 +65,5 @@
   <text x="420" y="420" fill="#334155" font-size="13">CM33_S：CM33_NS_APP_BOOT_ADDR</text>
   <text x="420" y="444" fill="#334155" font-size="13">__TZ_set_MSP_NS(ns_stack)</text>
   <text x="420" y="468" fill="#334155" font-size="13">NonSecure_ResetHandler()</text>
-  <text x="420" y="500" fill="#64748b" font-size="12">時刻：HackMD Ch13/14/16</text>
+  <text x="420" y="500" fill="#64748b" font-size="12">章節：HackMD Ch13/14/16</text>
 </svg>
