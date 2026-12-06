@@ -1,6 +1,6 @@
 # 教材地圖（COURSE MAP）
 
-本檔是 [README.md](../README.md) 的逐檔索引：列出本次整理後入庫的約 **355 個檔案**、用途、新舊路徑對照、技能矩陣與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
+本檔是 [README.md](../README.md) 的逐檔索引：列出本次整理後入庫的約 **357 個檔案**、用途、新舊路徑對照、技能矩陣、影片索引與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
 
 [![教材重組對照](img/reorg-map.svg)](img/reorg-map.svg)
 
@@ -79,7 +79,8 @@
 | `docs/COURSE-MAP.md` | 本頁 |
 | `docs/REPO-ANALYSIS.md` | 技術解析 |
 | `docs/PUSH-RECORD.md` | 推送與驗證紀錄 |
-| `docs/img/*.svg`（9 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、程式專案、修復流程 |
+| `docs/VIDEO-INDEX.md` | 播放清單與 5 支影片的資料夾對應、查證方式 |
+| `docs/img/*.svg`（10 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、程式專案、修復流程、影片對應 |
 
 ---
 
@@ -135,7 +136,24 @@ flowchart TB
 
 ---
 
-## 5. 排除清單（不在 repo 內）
+## 5. 上課影片索引
+
+播放清單 [`PLQQS_pMMWPng`](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) 與授課筆記中的直播影片，已逐一寫入各堂 README。完整總表見 [VIDEO-INDEX.md](VIDEO-INDEX.md)，對應圖見 [video-map.svg](img/video-map.svg)。
+
+| 堂次 | 影片 ID | 原始標題 | 狀態 |
+| --- | --- | --- | --- |
+| Class 01 | `VLFchBEuYNE` | `20261122-infineon-day1` | 直播（筆記記錄） |
+| Class 02 | `7Y949APfjII` | `20261129-infineon-day2` | 直播（筆記記錄） |
+| Class 03 | `kXXhhUJFgtk` | `202611206-infineon-day3` | 直播（筆記記錄） |
+| Class 03 | `L5U1AweIKVA` | `Class03-20261206-...班1` | ✅ 播放清單唯一可播放 |
+| Class 03 | `zKocrNGLTTI` | `Class03-20261206-...班` | 同日存檔 |
+| `code/` | `7Y949APfjII`、`L5U1AweIKVA` | GPIO／按鈕講解 | 程式對照 |
+
+> 播放清單顯示「3 部影片・已隱藏 2 部無法播放的影片」；本表保留所有可查證 ID，以 oEmbed 驗證標題與作者。
+
+---
+
+## 6. 排除清單（不在 repo 內）
 
 | 項目 | 數量 | 大小 | 原因 |
 | --- | --- | :---: | --- |

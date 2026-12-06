@@ -9,6 +9,15 @@
 | 講義 | https://drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo |
 | 短網址 | http://www.powenko.com/?c=VFDLGi |
 | 官方 BSP | https://infineon.github.io/TARGET_KIT_PSE84_AI/html/index.html |
+| 播放清單 | [車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) |
+
+## 上課影片
+
+| 影片 | 原始標題 | 日期 | 說明 |
+| --- | --- | --- | --- |
+| [▶ VLFchBEuYNE](https://www.youtube.com/watch?v=VLFchBEuYNE) | `20261122-infineon-day1`（Powen Ko） | 2026-11-22 | 本堂直播：模組介紹、MTB 安裝、Launcher 修復與 Blinky；對應 `day1.md`、`day1/day1.docx` 與兩份 KIT_PSE84_AI PDF |
+
+> 播放清單 `PLQQS_pMMWPng` 共 3 部影片，其中 2 部目前遭 YouTube 標記為無法播放；完整影片索引見 [`docs/VIDEO-INDEX.md`](../docs/VIDEO-INDEX.md)。
 
 ## 檔案導覽
 

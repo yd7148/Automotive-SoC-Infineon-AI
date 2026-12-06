@@ -14,6 +14,7 @@
 | 開發板 | Infineon **PSoC™ Edge E84 AI Kit（KIT_PSE84_AI）**、PSE846GPS2DBZC4A |
 | 主要工具 | ModusToolbox™ 1.8.0、Eclipse `mtw`、VS Code＋Cortex-Debug＋clangd、KitProg3、DEEPCRAFT™ Studio、TensorFlow Lite for Microcontrollers |
 | 上課直播 | [Class 01](https://youtube.com/live/VLFchBEuYNE?feature=share) · [Class 02](https://youtube.com/live/7Y949APfjII?feature=share) · [Class 03](https://youtube.com/live/kXXhhUJFgtk?feature=share) |
+| 播放清單 | [車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) |
 | 講義雲端 | [Google Drive：2026-健行-infineon-edgeAI](https://drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo) · [短網址](http://www.powenko.com/?c=VFDLGi) |
 | 文件語言 | 繁體中文 |
 
@@ -79,6 +80,12 @@ flowchart TB
 [![課程時間軸](docs/img/course-timeline.svg)](docs/img/course-timeline.svg)
 
 > 教材重組路徑（舊 `2026-健行-infineon-edgeAI/` → `Class01/day1/`、`Class02/day2/`）見 [docs/img/reorg-map.svg](docs/img/reorg-map.svg)。
+
+### 上課影片對應（SVG）
+
+[![影片與資料夾對應](docs/img/video-map.svg)](docs/img/video-map.svg)
+
+> 播放清單 `PLQQS_pMMWPng` 共 3 部影片，其中 2 部目前被 YouTube 標記為無法播放；5 支可查證影片的完整索引見 [docs/VIDEO-INDEX.md](docs/VIDEO-INDEX.md)。
 
 ---
 
@@ -237,7 +244,16 @@ flowchart LR
 | TensorFlow Lite Micro | https://www.tensorflow.org/lite/microcontrollers?hl=zh-tw |
 | AN235935 | Getting started with PSOC™ Edge on ModusToolbox™ |
 
-> Google Drive 資料夹需登入／JavaScript 才能列出檔案，本機 `day1/`、`day2/`、`Class03` 內的 DOCX／PDF 為其在課堂當日的快照，做為離線查閱依據。
+### 7.1 播放清單與影片對照
+
+| 堂次 | 影片 | 原始標題 | 對照資料夾 |
+| --- | --- | --- | --- |
+| Class 01 | [VLFchBEuYNE](https://www.youtube.com/watch?v=VLFchBEuYNE) | `20261122-infineon-day1` | [Class01-2026-11-22/](Class01-2026-11-22/README.md) |
+| Class 02 | [7Y949APfjII](https://www.youtube.com/watch?v=7Y949APfjII) | `20261129-infineon-day2` | [Class02-2026-11-29/](Class02-2026-11-29/README.md) |
+| Class 03 | [kXXhhUJFgtk](https://www.youtube.com/watch?v=kXXhhUJFgtk) · [L5U1AweIKVA](https://www.youtube.com/watch?v=L5U1AweIKVA) · [zKocrNGLTTI](https://www.youtube.com/watch?v=zKocrNGLTTI) | `day3` / `...班1` / `...班` | [Class03-2026-12-06/](Class03-2026-12-06/README.md) |
+| 程式 | [7Y949APfjII](https://www.youtube.com/watch?v=7Y949APfjII) · [L5U1AweIKVA](https://www.youtube.com/watch?v=L5U1AweIKVA) | GPIO／按鈕講解 | [code/](code/README.md) |
+
+> Google Drive 資料夾需登入／JavaScript 才能列出檔案，本機 `day1/`、`day2/`、`Class03` 內的 DOCX／PDF 為其在課堂當日的快照，做為離線查閱依據。
 
 ---
 
@@ -258,7 +274,7 @@ flowchart TB
 ```
 
 - **分支策略**：單一 `main` 分支，線性提交；本次整理為第二次教材推送。
-- **入庫規模**：約 **355 檔／289 MB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案與完整 MTB 專案原始碼）。
+- **入庫規模**：約 **357 檔／289 MB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案、完整 MTB 專案原始碼與影片索引）。
 - **排除項目**：Eclipse／EBWebView `.metadata/`（含 Cookies／Login Data）、Word 鎖定與暫存檔、`desktop.ini`、Python 快取，以及 `code/vs_code_02_led/build/` 內 1,704 個可重建產物（約 51 MB）。
 - **大型檔案**：單檔最大 40.64 MB < GitHub 100 MB 硬上限，未使用 Git LFS。
 - **授權**：本機無 Git／gh，使用 MinGit 可攜版＋GitHub Device Flow；詳見 [docs/PUSH-RECORD.md](docs/PUSH-RECORD.md)。
@@ -274,6 +290,7 @@ flowchart TB
 | [docs/COURSE-MAP.md](docs/COURSE-MAP.md) | 逐檔清單、新舊路徑對照、技能矩陣與閱讀順序 |
 | [docs/REPO-ANALYSIS.md](docs/REPO-ANALYSIS.md) | 專案說明與技術解析（架構、工具鏈、AI 流程、GPIO、故障案例） |
 | [docs/PUSH-RECORD.md](docs/PUSH-RECORD.md) | 推送流程、指令、檢核清單與驗證紀錄 |
+| [docs/VIDEO-INDEX.md](docs/VIDEO-INDEX.md) | 播放清單與 5 支影片的資料夾對應、查證方式 |
 | [docs/img/repo-structure.svg](docs/img/repo-structure.svg) | 倉庫結構總覽圖 |
 | [docs/img/course-timeline.svg](docs/img/course-timeline.svg) | 三堂課時間軸 |
 | [docs/img/reorg-map.svg](docs/img/reorg-map.svg) | 教材重組新舊路徑對照 |
@@ -282,6 +299,7 @@ flowchart TB
 | [docs/img/board-block.svg](docs/img/board-block.svg) | KIT_PSE84_AI 功能區塊圖 |
 | [docs/img/gpio-pin-map.svg](docs/img/gpio-pin-map.svg) | GPIO 腳位與按鈕／LED 對應圖 |
 | [docs/img/code-archive-map.svg](docs/img/code-archive-map.svg) | `code/` 專案封存與原始碼結構圖 |
+| [docs/img/video-map.svg](docs/img/video-map.svg) | 播放清單與各堂資料夾對應圖 |
 | [docs/img/setup-repair-flow.svg](docs/img/setup-repair-flow.svg) | error 991533 修復流程圖 |
 | [Class01-2026-11-22/README.md](Class01-2026-11-22/README.md) | Class 01 導覽 |
 | [Class02-2026-11-29/README.md](Class02-2026-11-29/README.md) | Class 02 導覽 |
@@ -290,4 +308,4 @@ flowchart TB
 
 ---
 
-*文件最後更新：2026-12-06（教材重組第二次推送：新增 Class03 與 `code/`，`day1/day2` 就地歸檔；約 355 檔／289 MB 入庫）*
+*文件最後更新：2026-12-06（整合播放清單與上課影片：新增 `docs/VIDEO-INDEX.md` 與 `video-map.svg`，各堂 README 附影片連結；約 357 檔／289 MB 入庫）*

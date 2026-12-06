@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="520" viewBox="0 0 1180 520" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#b91c1c"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1180" height="520" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1180" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">上課影片與資料夾對應｜播放清單 PLQQS_pMMWPng</text>
+  <text x="1148" y="38" fill="#fecaca" font-size="13" text-anchor="end">2026-12-06 查證</text>
+
+  <rect x="40" y="100" width="250" height="300" rx="12" fill="#fff" stroke="#ef4444" stroke-width="2"/>
+  <rect x="40" y="100" width="250" height="38" rx="12" fill="#fee2e2"/>
+  <text x="60" y="126" fill="#991b1b" font-size="15" font-weight="bold">YouTube 播放清單</text>
+  <text x="60" y="164" fill="#334155" font-size="13">3 部影片</text>
+  <text x="60" y="190" fill="#334155" font-size="13">1 部可播放</text>
+  <text x="60" y="216" fill="#334155" font-size="13">2 部無法播放（已隱藏）</text>
+  <line x1="60" y1="240" x2="270" y2="240" stroke="#fecaca" stroke-width="2"/>
+  <text x="60" y="268" fill="#991b1b" font-size="13" font-weight="bold">可播放</text>
+  <text x="60" y="294" fill="#334155" font-size="12">L5U1AweIKVA</text>
+  <text x="60" y="318" fill="#334155" font-size="12">Class03-...班1</text>
+  <text x="60" y="356" fill="#64748b" font-size="12">建立者：留五針</text>
+  <text x="60" y="380" fill="#64748b" font-size="12">頻道：UC7CKywb7AzLl4lfgNjQNSsA</text>
+
+  <path d="M290 180 L370 180" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M290 300 L370 300" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="380" y="100" width="340" height="130" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="400" y="128" fill="#1e40af" font-size="15" font-weight="bold">直播（Powen Ko／柯博文）</text>
+  <text x="400" y="156" fill="#334155" font-size="13">VLFchBEuYNE　day1　11-22</text>
+  <text x="400" y="180" fill="#334155" font-size="13">7Y949APfjII　day2　11-29</text>
+  <text x="400" y="204" fill="#334155" font-size="13">kXXhhUJFgtk　day3　12-06</text>
+
+  <rect x="380" y="250" width="340" height="150" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="400" y="278" fill="#047857" font-size="15" font-weight="bold">留五針課堂存檔（Class03）</text>
+  <text x="400" y="306" fill="#334155" font-size="13">L5U1AweIKVA　班1　可播放</text>
+  <text x="400" y="330" fill="#334155" font-size="13">zKocrNGLTTI　班　同日另一段</text>
+  <text x="400" y="366" fill="#64748b" font-size="12">標題含 20261206，與 Class03 同日</text>
+  <text x="400" y="388" fill="#64748b" font-size="12">已寫入 Class03 README</text>
+
+  <path d="M720 180 L800 180" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M720 320 L800 320" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="810" y="100" width="330" height="300" rx="12" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+  <rect x="810" y="100" width="330" height="38" rx="12" fill="#e0e7ff"/>
+  <text x="830" y="126" fill="#3730a3" font-size="15" font-weight="bold">repo 內部對應</text>
+  <text x="830" y="164" fill="#334155" font-size="13">Class01-2026-11-22/README.md</text>
+  <text x="830" y="194" fill="#334155" font-size="13">Class02-2026-11-29/README.md</text>
+  <text x="830" y="224" fill="#334155" font-size="13">Class03-2026-12-06/README.md</text>
+  <text x="830" y="254" fill="#334155" font-size="13">code/README.md</text>
+  <line x1="830" y1="278" x2="1120" y2="278" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="830" y="306" fill="#3730a3" font-size="13" font-weight="bold">docs/VIDEO-INDEX.md</text>
+  <text x="830" y="332" fill="#475569" font-size="12">影片 ID・標題・日期・狀態總表</text>
+  <text x="830" y="356" fill="#475569" font-size="12">oEmbed + 筆記交叉查證</text>
+  <text x="830" y="386" fill="#64748b" font-size="12">每堂 README 附可直接點擊連結</text>
+
+  <rect x="380" y="430" width="760" height="50" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="400" y="461" fill="#92400e" font-size="13" font-weight="bold">注意：播放清單中另有 2 部無法播放的影片，標題無法由公開 API 取得；直播 ID 以授課筆記為準保留。</text>
+</svg>

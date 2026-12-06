@@ -2,6 +2,16 @@
 
 本資料夾收錄六份以 RAR 封存的課堂專案，以及一份解除封裝的完整 ModusToolbox™ 工作區 `vs_code_02_led/`。它是 [`day2.md`](../Class02-2026-11-29/day2.md) 中逐段講解程式碼的對應實作，也是從「環境安裝」走向「可重現韌體」的落點。
 
+## 對照影片
+
+| 影片 | 標題 | 對照內容 |
+| --- | --- | --- |
+| [▶ 7Y949APfjII](https://www.youtube.com/watch?v=7Y949APfjII) | `20261129-infineon-day2` | GPIO／SW1 程式碼講解，對應 `03～06` 號 RAR 與 `day2.md` |
+| [▶ L5U1AweIKVA](https://www.youtube.com/watch?v=L5U1AweIKVA) | `Class03-20261206-...班1` | 播放清單中可播放的課堂錄影 |
+| [▶ kXXhhUJFgtk](https://www.youtube.com/watch?v=kXXhhUJFgtk) | `202611206-infineon-day3` | 第三堂直播，對應 `Class03` 筆記 |
+
+播放清單：[車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng)。完整影片索引見 [`docs/VIDEO-INDEX.md`](../docs/VIDEO-INDEX.md)。
+
 [![程式專案地圖](../docs/img/code-archive-map.svg)](../docs/img/code-archive-map.svg)
 
 | 路徑 | 大小 | 說明 |

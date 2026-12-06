@@ -9,6 +9,17 @@
 | 講義 | https://drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo?usp=sharing |
 | 短網址 | http://www.powenko.com/?c=VFDLGi |
 | MTB 安裝教學 | https://youtu.be/tOk3Q9gtFdk |
+| 播放清單 | [車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) |
+
+## 上課影片
+
+| 影片 | 原始標題 | 作者 | 說明 |
+| --- | --- | --- | --- |
+| [▶ kXXhhUJFgtk](https://www.youtube.com/watch?v=kXXhhUJFgtk) | `202611206-infineon-day3`（標題原文如此） | Powen Ko | 本堂直播，對應累積筆記的 `@Class03-2026-12-06` 段落 |
+| [▶ L5U1AweIKVA](https://www.youtube.com/watch?v=L5U1AweIKVA) | `Class03-20261206-車載系統系統晶片Infineon AI 通訊程式班1` | 留五針 | ✅ **播放清單中唯一可播放的影片**，課堂當日存檔 |
+| [▶ zKocrNGLTTI](https://www.youtube.com/watch?v=zKocrNGLTTI) | `Class03-20261206-車載系統系統晶片Infineon AI 通訊程式班` | 留五針 | 同日另一段存檔，與 `code/` 的 GPIO 練習互相對照 |
+
+> 播放清單 `PLQQS_pMMWPng` 由留五針建立，共 3 部影片；另有 2 部目前被 YouTube 標記為無法播放而隱藏。完整索引與查證方式見 [`docs/VIDEO-INDEX.md`](../docs/VIDEO-INDEX.md)。
 
 ## 檔案導覽
 

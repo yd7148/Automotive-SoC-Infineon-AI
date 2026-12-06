@@ -9,6 +9,16 @@
 | 講義 | https://drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo |
 | Jetson nano 講義 | https://drive.google.com/drive/folders/1-4GG-kUfrkhAgmqCxYnku2FehVBoBCUW |
 | HackMD：GPIO／按鈕 | [GPIO](https://hackmd.io/@PowenKo/rkY_izF17g) · [按鈕](https://hackmd.io/@PowenKo/B1vkG5Pxze) |
+| 播放清單 | [車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) |
+
+## 上課影片
+
+| 影片 | 原始標題 | 日期 | 說明 |
+| --- | --- | --- | --- |
+| [▶ 7Y949APfjII](https://www.youtube.com/watch?v=7Y949APfjII) | `20261129-infineon-day2`（Powen Ko） | 2026-11-29 | 本堂直播：DEEPCRAFT／TFLM、VS Code 除錯、GPIO 與 SW1；對應 `day2.md`、`day2/day2.docx` 與 `code/` 內 GPIO 範例 |
+| [▶ VLFchBEuYNE](https://www.youtube.com/watch?v=VLFchBEuYNE) | `20261122-infineon-day1`（前一堂） | 2026-11-22 | 環境建立與 991533 修復，供銜接參考（見 [Class01](../Class01-2026-11-22/README.md)） |
+
+> 播放清單 `PLQQS_pMMWPng` 共 3 部影片，其中 2 部目前遭 YouTube 標記為無法播放；完整影片索引見 [`docs/VIDEO-INDEX.md`](../docs/VIDEO-INDEX.md)。
 
 ## 檔案導覽
 

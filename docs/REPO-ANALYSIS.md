@@ -259,7 +259,35 @@ flowchart TB
 
 ---
 
-## 9. 風險與建議
+## 9. 影片資料來源與可取得性
+
+[![影片與資料夾對應](img/video-map.svg)](img/video-map.svg)
+
+本 repo 的「直播」與「當日存檔」有兩類來源，兩者互補：
+
+- **授課直播（Powen Ko／柯博文老師）**：`VLFchBEuYNE`（day1）、`7Y949APfjII`（day2）、`kXXhhUJFgtk`（day3），ID 來自三份筆記，標題經 YouTube oEmbed 驗證。
+- **課堂存檔（留五針頻道）**：`L5U1AweIKVA`（Class03-...班1）與 `zKocrNGLTTI`（Class03-...班）。前者是播放清單 `PLQQS_pMMWPng` 中唯一對外可播放的影片。
+
+```mermaid
+flowchart TB
+    V["影片來源"] --> L["直播：day1 / day2 / day3<br/>Powen Ko"]
+    V --> A["存檔：Class03 班 / 班1<br/>留五針"]
+    L --> C1["Class01 README"]
+    L --> C2["Class02 README"]
+    L --> C3["Class03 README"]
+    A --> C3
+    C2 --> CD["code/README.md<br/>GPIO 範例對照"]
+    C3 --> CD
+    C1 --> IX["docs/VIDEO-INDEX.md"]
+    C2 --> IX
+    C3 --> IX
+```
+
+> 2026-12-06 以瀏覽器實際查證：播放清單標示「3 部影片」，但其中 2 部顯示「無法播放」而被隱藏。因此本 repo 以筆記中的直播 ID 為主，同時保留可播放的存檔影片，並在 [VIDEO-INDEX.md](VIDEO-INDEX.md) 如實記載狀態。
+
+---
+
+## 10. 風險與建議
 
 | 項目 | 現況 | 建議 |
 | --- | --- | --- |
@@ -270,10 +298,11 @@ flowchart TB
 | 筆記格式 | `day1.md`／`day2.md` 含大量 base64 內嵌圖片（合計約 3.5 MB） | 保留原始轉換結果；GitHub 可直接預覽，但文字搜尋會被 base64 干擾 |
 | 外部連結效期 | HackMD、Google Drive、短網址可能失效 | 重要內容已內嵌於 DOCX／Markdown；建議定期存檔 |
 | 智慧財產 | `.exe`／`.rar` 為 Infineon 官方或課堂教材 | 僅供教學參考，散播前確認授權條款 |
+| 影片可取得性 | 播放清單 3 部中有 2 部目前無法播放 | 保留影片 ID 與標題於 [VIDEO-INDEX.md](VIDEO-INDEX.md)；若恢復只需更新狀態欄 |
 
 ---
 
-## 10. 小結
+## 11. 小結
 
 這個 repo 的價值不在「檔案很多」，而在它**完整保留了一條 Edge AI 入門鏈的每一個接縫**：從 Win11 設定、安裝失敗、登錄修復、BSP 與 Blinky，到模型訓練資料量守則、GPIO 腳位衝突，以及把課堂程式封存成可重現的 RAR／MTB 專案。它與 INDUSTRY-4.0 形成互補——後者談 PLC／Node-RED 的工廠側，前者談 MCU／TFLM 的車用邊緣側。
 
