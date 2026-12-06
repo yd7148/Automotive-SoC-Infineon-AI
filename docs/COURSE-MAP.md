@@ -1,91 +1,151 @@
 # 教材地圖（COURSE MAP）
 
-本檔是 [README.md](../README.md) 的逐檔索引：列出上傳的 25 個檔案、用途、建議閱讀順序與技能矩陣。
+本檔是 [README.md](../README.md) 的逐檔索引：列出本次整理後入庫的約 **355 個檔案**、用途、新舊路徑對照、技能矩陣與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
+
+[![教材重組對照](img/reorg-map.svg)](img/reorg-map.svg)
 
 ---
 
 ## 1. 檔案總表
 
-### 1.1 `2026-健行-infineon-edgeAI/`（10 檔／56.7 MB）
+### 1.1 `Class01-2026-11-22/`（13 檔／60.8 MB）
 
 | 檔案 | 大小 | 類型 | 用途 |
 | --- | --- | --- | --- |
-| `day1/day1.docx` | 1.93 MB | 筆記 | 直播／講義／HackMD 連結、MTB 下載位置、VS Code 與 MobaXterm 安裝、Launcher 異常處理 |
+| `README.md` | — | 導覽 | 第一堂重點、直播與講義連結 |
+| `day1.md` | 0.72 MB | 筆記 Markdown | 由 DOCX 轉出的當日筆記，含 base64 內嵌截圖；MTB 下載、Launcher 異常處理、VS Code／MobaXterm 安裝 |
+| `day1/day1.docx` | 1.93 MB | 筆記 | 直播／講義／HackMD 連結與工具清單（由舊健行資料夾移入） |
 | `day1/KIT_PSE84_AI quick start guide.pdf` | 4.61 MB | 手冊 | 板卡快速上手、接線與第一次燒錄 |
 | `day1/KIT_PSE84_AI user guide.pdf` | 9.08 MB | 手冊 | 完整硬體架構、KitProg3、感測器與介面說明 |
-| `00-軟體/ModusToolboxSetupInstaller_1.7.1.1738_windows_x64_signed.exe` | 40.29 MB | 安裝檔 | ModusToolbox 1.7.1 安裝程式 |
-| `關閉Win11智慧型應用程式管理/0.png` ～ `4.png` | 0.07～0.28 MB | 截圖 | Win11 隱私／智慧型應用程式設定操作步驟 |
-| `FFD51C87BB76C6F8D30F6E1D67AAF1431F8D8444.jpg` | 0.16 MB | 圖片 | 課程議程／板卡照片 |
-
-### 1.2 `Class01-2026-11-22/`（8 檔／44.5 MB）
-
-| 檔案 | 大小 | 類型 | 用途 |
-| --- | --- | --- | --- |
-| `Class01-2026-11-21-Automotive-SoC-Infineon A-Notes.docx` | 3.60 MB | 筆記 | 累積授課筆記：PTE 產品頁、DEEPCRAFT、TFLM、error 991533 修復紀實、Blinky macro、板卡文件連結 |
-| `Day1-2026-11-21.docx` | 0.06 MB | 筆記 | 當日基礎連結：直播、問卷、講義雲端、短網址 |
+| `Class01-2026-11-21-Automotive-SoC-Infineon A-Notes.docx` | 3.60 MB | 筆記 | 累積授課筆記：DEEPCRAFT、TFLM、**error 991533 修復紀實**、Blinky macro |
+| `Day1-2026-11-21.docx` | 0.06 MB | 筆記 | 當日基礎連結清單 |
 | `Agenda-FFD51C87....jpg` | 0.16 MB | 圖片 | 課程議程圖 |
-| `21-Backup/launcher.conf` | <0.01 MB | 設定備份 | Launcher Service 設定（通訊埠 60000、線上檢查網址） |
-| `21-Backup/oauth-login.settings.json` | <0.01 MB | 設定備份 | Infineon SSO OAuth 端點設定（**不含 token**） |
+| `21-Backup/launcher.conf` | <0.01 MB | 設定備份 | Launcher Service 設定（通訊埠 60000） |
+| `21-Backup/oauth-login.settings.json` | <0.01 MB | 設定備份 | Infineon SSO OAuth 端點（**不含 token**） |
 | `21-Backup/update-metadata.json` | <0.01 MB | 設定備份 | 更新的中繼資料 |
 | `21-Backup/新文字文件.txt` | <0.01 MB | 筆記 | 本機資源路徑備註 |
-| `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | ModusToolbox 1.8.0 安裝程式（SHA256 前 16 碼 `D9D9E752EC82A563`） |
+| `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | ModusToolbox 1.8.0 安裝程式 |
 
-### 1.3 `Class02-2026-11-29/`（6 檔／46.3 MB）
+### 1.2 `Class02-2026-11-29/`（16 檔／86.1 MB）
 
 | 檔案 | 大小 | 類型 | 用途 |
 | --- | --- | --- | --- |
-| `Class02-2026-11-22-Automotive-SoC-Infineon A-Notes.docx` | 5.65 MB | 筆記 | 延續 Class01，新增 `@2026-11-29` 段落：講義位置、Jetson nano 講義、`Cy_GPIO_Inv` 範例、GPIO_PRT16、SW1／LED 腳位 |
+| `README.md` | — | 導覽 | 第二堂重點、直播與講義連結 |
+| `day2.md` | 2.75 MB | 筆記 Markdown | `day2.docx` 的 Markdown 版，含完整 GPIO／按鈕範例程式碼與 base64 截圖 |
+| `day2/day2.docx` | 3.98 MB | 筆記 | 第二堂原始筆記 |
+| `day2/IMG_9140.jpg`、`IMG_9145.jpg`、`IMG_9146.jpg` | 1.65～2.40 MB | 照片 | 課堂板卡接線／外接按鈕實拍 |
+| `day2/KIT_PSE84_AI quick start guide.pdf` | 4.61 MB | 手冊 | 快速上手（單堂獨立取用副本） |
+| `day2/KIT_PSE84_AI user guide.pdf` | 9.08 MB | 手冊 | 完整使用者指南（單堂獨立取用副本） |
+| `day2/infineon-kit-pse84-ai-qsg-usermanual-en.pdf` | 4.61 MB | 手冊 | 快速上手指南（官方英文檔名副本） |
+| `day2/infineon-kit-pse84-ai-user-guide-usermanual-en.pdf` | 9.08 MB | 手冊 | 使用者指南（官方英文檔名副本） |
+| `Class02-2026-11-22-Automotive-SoC-Infineon A-Notes.docx` | 5.65 MB | 筆記 | 延續 Class01，新增 `@2026-11-29`：`Cy_GPIO_Inv`、GPIO_PRT16、SW1／LED 腳位 |
 | `21-Backup/*`（4 檔） | <0.01 MB | 設定備份 | 同 Class01 的 Launcher 設定快照 |
-| `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | 與 Class01 那份位元完全相同（重複快照，刻意保留） |
+| `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | 與 Class01 位元相同（重複快照，刻意保留） |
 
-### 1.4 根目錄
+> `day2/` 內兩組 PDF 內容兩兩相同，僅檔名不同；與 INDUSTRY-4.0 相同，**刻意不去重**，確保單堂可獨立取用。
 
-| 檔案 | 大小 | 用途 |
+### 1.3 `Class03-2026-12-06/`（7 檔／46.6 MB）
+
+| 檔案 | 大小 | 類型 | 用途 |
+| --- | --- | --- | --- |
+| `README.md` | — | 導覽 | 第三堂導覽（直播 `kXXhhUJFgtk`、與前兩堂的差異） |
+| `Class03-2026-12-06.docx` | 5.94 MB | 筆記 | 累積筆記：前段沿用 11-22／11-29 內容，末段 `@Class03-2026-12-06` 記錄直播、講義、短網址；註記「UART 讀取還沒做」 |
+| `21-Backup/*`（4 檔） | <0.01 MB | 設定備份 | Launcher 設定快照 |
+| `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | 第三堂仍沿用同一份 1.8.0 安裝檔 |
+
+> Class03 的 DOCX 是**累積快照**：`@2026-11-22-`、`@2026-11-29-Sunday`、`@Class03-2026-12-06` 三段並存，適合用關鍵字切分閱讀。
+
+### 1.4 `code/`（303 檔／94.8 MB）
+
+| 路徑 | 大小 | 類型 | 用途 |
+| --- | --- | --- | --- |
+| `README.md` | — | 導覽 | 原始碼與 RAR 專案索引 |
+| `01-helloWorld_IDE/PSOC_Edge_Hello_World.rar` | 21.85 MB | 專案封存 | Eclipse `mtw` 版 Hello World |
+| `02-VScode-HelloWorld/vs-01-helloworld.rar` | 12.37 MB | 專案封存 | VS Code 版 Hello World |
+| `03-VSCode-GPIO-輸出LED_Port_16_Pin_0/vs-01-helloworld.rar` | 12.40 MB | 專案封存 | 外接 LED（P16.0） |
+| `04-VSCode-GPIO-輸出3LED_霹靂燈_P16.6_p17.4_p17.3/vs-01-helloworld.rar` | 12.40 MB | 專案封存 | 三顆外接 LED 輪流點亮 |
+| `05_VSCode-GPIO-輸入板子上的按鈕-控制板子上的3LED/vs-01-helloworld.rar` | 12.41 MB | 專案封存 | 讀 SW1 控制板載 LED1~3 |
+| `06-VSCode-GPIO-外邊的按鈕和LED燈/hello.rar` | 12.35 MB | 專案封存 | 外部按鈕 P17.4 → 外部 LED P17.3 |
+| `LED_example.txt` | <0.01 MB | 程式片段 | LED 控制程式摘錄 |
+| `vs_code_02_led/`（295 檔） | 12.3 MB | ModusToolbox 專案 | BSP、三個核心專案、`libs/`、`configs/`、`.vscode/`、Doxygen 文件 |
+
+[![程式專案地圖](img/code-archive-map.svg)](img/code-archive-map.svg)
+
+### 1.5 根目錄與 `docs/`
+
+| 檔案 | 用途 |
+| --- | --- |
+| `README.md`、`LICENSE`、`.gitignore`、`image.png` | 總覽、授權、排除規則與板卡圖片 |
+| `docs/COURSE-MAP.md` | 本頁 |
+| `docs/REPO-ANALYSIS.md` | 技術解析 |
+| `docs/PUSH-RECORD.md` | 推送與驗證紀錄 |
+| `docs/img/*.svg`（9 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、程式專案、修復流程 |
+
+---
+
+## 2. 新舊路徑對照（本次整理）
+
+| 舊路徑（`2026-健行-infineon-edgeAI/`） | 新路徑 | 處置 |
 | --- | --- | --- |
-| `image.png` | 0.48 MB | 課程／板卡圖片 |
-| `README.md`、`docs/*`、`各資料夾/README.md` | — | 本 repo 的說明、地圖、解析與推送紀錄 |
-| `.gitignore` | — | 排除工作區快取與暫存檔 |
+| `day1/day1.docx` | `Class01-2026-11-22/day1/day1.docx` | 移動 |
+| `day1/KIT_PSE84_AI quick start guide.pdf` | `Class01-2026-11-22/day1/...` | 移動 |
+| `day1/KIT_PSE84_AI user guide.pdf` | `Class01-2026-11-22/day1/...` | 移動 |
+| `00-軟體/ModusToolboxSetupInstaller_1.7.1.1738_...exe` | — | 移除（40.29 MB，1.8.0 已足以重現環境） |
+| `關閉Win11智慧型應用程式管理/0.png` ～ `4.png` | — | 移除（Macro 與 `day1.md` 已保留操作說明） |
+| `FFD51C87BB76C6F8D30F6E1D67AAF1431F8D8444.jpg` | `Class01-2026-11-22/Agenda-FFD51C87....jpg` | 由 Class01 同名快照取代 |
+| `README.md` | `Class01`、`Class02`、`Class03`、`code/` 各自 README | 拆分為四份導覽 |
+
+> Git 將其中 4 個完全相同的檔案偵測為 rename，其餘 7 個為 delete；這是**教材重新歸檔**，不是內容遺失。
 
 ---
 
-## 2. 技能矩陣
+## 3. 技能矩陣
 
-| 技能 | 健行 Day1 | Class 01 | Class 02 | 對應教材 |
-| --- | :---: | :---: | :---: | --- |
-| 車用 MCU／Edge AI 概論 | ● | ● | ● | 兩份筆記、product page 連結 |
-| 板卡硬體認識 | ● | | | `KIT_PSE84_AI user guide.pdf` |
-| Win11 環境前置 | ● | | | `關閉Win11智慧型應用程式管理/` |
-| ModusToolbox 安裝 | ● | ● | | 1.7.1／1.8.0 安裝檔 |
-| Launcher 故障修復 | ● | ● | | `day1.docx`、Class01 筆記、`21-Backup/` |
-| Eclipse `mtw`／BSP | | ● | | Class01 筆記（`BLINKY_LED_DELAY_MSEC`） |
-| VS Code／Cortex-Debug／clangd | ● | | ● | `day1.docx`、Class02 筆記 |
-| DEEPCRAFT／AI Hub | | ● | ● | 兩份筆記 |
-| TensorFlow Lite Micro | | ● | ● | 兩份筆記 |
-| GPIO／按鈕／LED 實作 | | | ● | Class02 筆記（`Cy_GPIO_Inv`） |
-| 資料收集規範（每類 ≥200 筆） | | ● | | Class01 筆記 |
+| 技能 | Class 01 | Class 02 | Class 03 | `code/` | 對應教材 |
+| --- | :---: | :---: | :---: | :---: | --- |
+| 車用 MCU／Edge AI 概論 | ● | ● | ● | | 三份筆記、product page 連結 |
+| 板卡硬體認識 | ● | ● | | | `day1/` 兩份 PDF、`board-block.svg` |
+| Win11 環境前置 | ● | | | | `day1.md`、健行截圖（已移除，說明保留） |
+| ModusToolbox 1.8.0 安裝 | ● | ● | ● | | 三份安裝檔 |
+| Launcher 故障修復（991533） | ● | | ● | | Class01 筆記、`21-Backup/` |
+| Eclipse `mtw`／BSP | ● | | | ● | `01-helloWorld_IDE.rar`、`vs_code_02_led/` |
+| VS Code／Cortex-Debug／clangd | ● | ● | | ● | `day2.md`、`.vscode/`、`code-workspace` |
+| DEEPCRAFT／AI Hub | ● | ● | ● | | 三份筆記 |
+| TensorFlow Lite Micro | ● | ● | | | Class01／Class02 筆記 |
+| GPIO／按鈕／LED 實作 | ● | ● | | ● | `day2.md`、六份 RAR、`vs_code_02_led/` |
+| 資料收集規範（每類 ≥200 筆） | ● | | ● | | Class01／Class03 筆記 |
+| UART 讀取 | | | ◐ | | Class03 註記「還沒做」 |
+
+> ● 已實作／已記錄；◐ 僅提及待辦。
 
 ---
 
-## 3. 建議閱讀順序
+## 4. 建議閱讀順序
 
 ```mermaid
 flowchart TB
-    A["1. README.md<br/>掌握全貌與版控政策"] --> B["2. 2026-健行/day1<br/>day1.docx + 兩份 PDF"]
-    B --> C["3. 關閉Win11.../0~4.png<br/>完成環境前置"]
-    C --> D["4. Class01 筆記<br/>MTB 1.8.0 + 991533 修復"]
-    D --> E["5. docs/REPO-ANALYSIS.md<br/>技術解析與架構"]
-    E --> F["6. Class02 筆記<br/>Edge AI + GPIO"]
-    F --> G["7. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
+    A["1. README.md<br/>掌握全貌與版控政策"] --> B["2. Class01/day1.md + day1/<br/>day1.docx 與兩份 PDF"]
+    B --> C["3. docs/REPO-ANALYSIS.md 第 3、5 節<br/>991533 修復紀實"]
+    C --> D["4. Class02/day2.md<br/>Edge AI + GPIO + 按鈕"]
+    D --> E["5. docs/img/gpio-pin-map.svg<br/>腳位對應"]
+    E --> F["6. code/README.md + vs_code_02_led/<br/>對照課堂程式"]
+    F --> G["7. Class03-2026-12-06.docx<br/>末段 @Class03 與待辦"]
+    G --> H["8. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
 ```
 
 ---
 
-## 4. 排除清單（不在 repo 內）
+## 5. 排除清單（不在 repo 內）
 
 | 項目 | 數量 | 大小 | 原因 |
-| --- | --- | --- | --- |
-| `**/.metadata/`（Eclipse + EBWebView） | 約 800 檔 | 約 148 MB | 瀏覽器 Cookies、Login Data、GPU/Shader 快取、DRM DLL；含個資且非教材 |
+| --- | --- | :---: | --- |
+| `**/.metadata/`（Eclipse + EBWebView） | 約 1,218 檔 | 約 217 MB | 瀏覽器 Cookies、Login Data、GPU/Shader 快取；含個資且非教材 |
+| `code/vs_code_02_led/build/` | 1,704 檔 | 約 51 MB | `.o/.d/.rsp/.elf/.hex` 等可重建產物 |
 | `~$*.docx`、`~WRL*.tmp`、`*.tmp` | 2 檔 | 約 5.2 MB | Word 鎖定／損毀暫存檔 |
 | `desktop.ini` | 1 檔 | <1 KB | Windows 資料夾中繼資料檔 |
 
-> 完整排除規則見 [../.gitignore](../.gitignore)，政策說明見 [README 第 7 節](../README.md#7-版控與檔案政策)。
+> 完整排除規則見 [../.gitignore](../.gitignore)，政策說明見 [README 第 8 節](../README.md#8-版控與檔案政策)。
+
+---
+
+*最後更新：2026-12-06（教材重組：Class01／02 就地新增 `day1/`、`day2/`；新增 Class03 與 `code/`）*

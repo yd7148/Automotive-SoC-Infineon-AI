@@ -18,5 +18,17 @@ __pycache__/
 *.py[cod]
 .venv/
 
+# ---- ModusToolbox / C 建置產物（可由原始碼重建，不進版控）----
+**/build/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.rsp
+*.elf
+*.hex
+*.map
+*.pyc
+
 # ---- 版本控制 ----
 .git/

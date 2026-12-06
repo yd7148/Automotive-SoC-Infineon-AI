@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1120" height="520" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1120" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">code/｜課堂專案封存與原始碼結構</text>
+  <text x="1088" y="38" fill="#bfdbfe" font-size="13" text-anchor="end">303 檔 · 94.8 MB · build/ 已排除</text>
+
+  <rect x="40" y="96" width="220" height="360" rx="12" fill="#1e40af"/>
+  <text x="60" y="130" fill="#fff" font-size="20" font-weight="bold">code/</text>
+  <text x="60" y="164" fill="#dbeafe" font-size="13">六份 RAR 專案封存</text>
+  <text x="60" y="188" fill="#dbeafe" font-size="13">LED_example.txt</text>
+  <text x="60" y="212" fill="#dbeafe" font-size="13">vs_code_02_led/</text>
+  <text x="60" y="256" fill="#93c5fd" font-size="13">單堂可獨立取用</text>
+  <text x="60" y="280" fill="#93c5fd" font-size="13">不解壓、不去重</text>
+  <text x="60" y="330" fill="#bfdbfe" font-size="12">RAR 合計約 83.8 MB</text>
+  <text x="60" y="356" fill="#bfdbfe" font-size="12">MTB 原始碼約 12.3 MB</text>
+  <text x="60" y="410" fill="#fde68a" font-size="12">build/ 1,704 檔排除</text>
+
+  <path d="M260 200 L340 200" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M260 380 L340 380" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="350" y="96" width="340" height="230" rx="10" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="350" y="96" width="340" height="36" rx="10" fill="#dbeafe"/>
+  <text x="370" y="121" fill="#1e3a8a" font-size="15" font-weight="bold">RAR 課堂專案（01 → 06）</text>
+  <g fill="#334155" font-size="13">
+    <text x="370" y="158">01-helloWorld_IDE　21.85 MB</text>
+    <text x="370" y="184">02-VScode-HelloWorld　12.37 MB</text>
+    <text x="370" y="210">03-GPIO 輸出 LED P16.0　12.40 MB</text>
+    <text x="370" y="236">04-GPIO 三顆霹靂燈　12.40 MB</text>
+    <text x="370" y="262">05-GPIO SW1 → 三顆 LED　12.41 MB</text>
+    <text x="370" y="288">06-GPIO 外部按鈕 → LED　12.35 MB</text>
+  </g>
+  <text x="370" y="314" fill="#64748b" font-size="12">IDE → VS Code → GPIO 輸入／輸出</text>
+
+  <rect x="350" y="350" width="340" height="106" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="370" y="378" fill="#92400e" font-size="15" font-weight="bold">LED_example.txt</text>
+  <text x="370" y="406" fill="#334155" font-size="13">1.4 KB 程式片段</text>
+  <text x="370" y="432" fill="#334155" font-size="13">與 day2.md 的 Cy_GPIO_Write 對應</text>
+
+  <rect x="730" y="96" width="350" height="360" rx="10" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+  <rect x="730" y="96" width="350" height="36" rx="10" fill="#e0e7ff"/>
+  <text x="750" y="121" fill="#3730a3" font-size="15" font-weight="bold">vs_code_02_led/（295 檔）</text>
+  <g fill="#334155" font-size="13">
+    <text x="750" y="158">bsps/TARGET_APP_KIT_PSE84_AI</text>
+    <text x="766" y="180">BSP · GeneratedSource · Doxygen</text>
+    <text x="750" y="208">proj_cm33_ns / proj_cm33_s</text>
+    <text x="766" y="230">CM33 安全與非安全應用</text>
+    <text x="750" y="258">proj_cm55（AI 推論核心）</text>
+    <text x="750" y="286">libs/ · configs/ · Makefile</text>
+    <text x="750" y="314">.vscode/ launch / tasks / settings</text>
+    <text x="750" y="342">.clangd · .cyignore · openocd.tcl</text>
+    <text x="750" y="370">vs_code_02_led.code-workspace</text>
+  </g>
+  <line x1="750" y1="392" x2="1060" y2="392" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="750" y="420" fill="#b91c1c" font-size="12" font-weight="bold">排除：build/ · *.o · *.elf · *.hex</text>
+  <text x="750" y="444" fill="#64748b" font-size="12">可由 Makefile 重建</text>
+</svg>

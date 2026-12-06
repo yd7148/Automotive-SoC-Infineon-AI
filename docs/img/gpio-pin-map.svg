@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#047857"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1120" height="560" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1120" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">GPIO 腳位與按鈕／LED 對應｜KIT_PSE84_AI</text>
+  <text x="1088" y="38" fill="#a7f3d0" font-size="13" text-anchor="end">來源：day2.md · code/ RAR 專案</text>
+
+  <!-- board -->
+  <rect x="40" y="96" width="320" height="400" rx="16" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <text x="200" y="132" fill="#93c5fd" font-size="16" font-weight="bold" text-anchor="middle">PSoC Edge E84</text>
+  <rect x="90" y="156" width="220" height="70" rx="8" fill="#1e293b" stroke="#475569"/>
+  <text x="200" y="184" fill="#e2e8f0" font-size="14" text-anchor="middle">CM33 ns/s + CM55</text>
+  <text x="200" y="208" fill="#94a3b8" font-size="12" text-anchor="middle">KitProg3 · Wi-Fi/BT · IMU</text>
+
+  <g font-size="13" fill="#cbd5e1">
+    <rect x="70" y="250" width="120" height="34" rx="6" fill="#1e293b" stroke="#3b82f6"/><text x="130" y="273" text-anchor="middle">P7[0] · SW1</text>
+    <rect x="210" y="250" width="120" height="34" rx="6" fill="#1e293b" stroke="#3b82f6"/><text x="270" y="273" text-anchor="middle">P10.7 · LED1</text>
+    <rect x="70" y="296" width="120" height="34" rx="6" fill="#1e293b" stroke="#3b82f6"/><text x="130" y="319" text-anchor="middle">P10.5 · LED2</text>
+    <rect x="210" y="296" width="120" height="34" rx="6" fill="#1e293b" stroke="#3b82f6"/><text x="270" y="319" text-anchor="middle">P20.6 · LED3</text>
+    <rect x="70" y="342" width="120" height="34" rx="6" fill="#1e293b" stroke="#f59e0b"/><text x="130" y="365" text-anchor="middle">P16.0 · 外接 LED</text>
+    <rect x="210" y="342" width="120" height="34" rx="6" fill="#1e293b" stroke="#f59e0b"/><text x="270" y="365" text-anchor="middle">P16.6 · LED</text>
+    <rect x="70" y="388" width="120" height="34" rx="6" fill="#1e293b" stroke="#f59e0b"/><text x="130" y="411" text-anchor="middle">P17.4 · 按鈕/LED</text>
+    <rect x="210" y="388" width="120" height="34" rx="6" fill="#1e293b" stroke="#f59e0b"/><text x="270" y="411" text-anchor="middle">P17.3 · LED</text>
+  </g>
+  <text x="200" y="466" fill="#64748b" font-size="12" text-anchor="middle">藍：板載預設　橘：外接／需改 HSIOM</text>
+
+  <!-- board pins to explanation -->
+  <path d="M330 267 L430 267" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M330 359 L430 359" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M330 405 L430 405" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="440" y="96" width="300" height="150" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="460" y="124" fill="#1e40af" font-size="15" font-weight="bold">板載按鈕 SW1</text>
+  <text x="460" y="152" fill="#334155" font-size="13">P7[0]，未按時 1KΩ 下拉</text>
+  <text x="460" y="178" fill="#334155" font-size="13">按下讀值 = 0</text>
+  <text x="460" y="204" fill="#334155" font-size="13">Cy_GPIO_Read(P7_0_PORT, P7_0_PIN)</text>
+  <text x="460" y="230" fill="#64748b" font-size="12">成功點亮 LED1~3（P10.7 / P10.5 / P20.6）</text>
+
+  <rect x="440" y="264" width="300" height="150" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="460" y="292" fill="#92400e" font-size="15" font-weight="bold">外接 LED 的陷阱</text>
+  <text x="460" y="320" fill="#334155" font-size="13">P16.0 預設為相機 D0 高阻</text>
+  <text x="460" y="346" fill="#334155" font-size="13">SetDrivemode(... STRONG_IN_OFF)</text>
+  <text x="460" y="372" fill="#334155" font-size="13">P17.4 預設 TCPWM → 改 GPIO</text>
+  <text x="460" y="398" fill="#334155" font-size="13">SetHSIOM(..., HSIOM_SEL_GPIO)</text>
+
+  <rect x="440" y="432" width="300" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="460" y="458" fill="#047857" font-size="14" font-weight="bold">多核心同步</text>
+  <text x="460" y="482" fill="#334155" font-size="12">wait 10000us 避免 CM55 覆寫 GPIO</text>
+
+  <rect x="780" y="96" width="300" height="400" rx="10" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+  <text x="800" y="124" fill="#3730a3" font-size="15" font-weight="bold">API 演進順序</text>
+  <g fill="#334155" font-size="13">
+    <text x="800" y="158">1. Cy_GPIO_Inv(LED1) 閃爍</text>
+    <text x="800" y="190">2. GPIO_PRT16 / 0U 不亮</text>
+    <text x="800" y="222">3. SetDrivemode 強驅動</text>
+    <text x="800" y="254">4. 三顆 LED Write 輪流</text>
+    <text x="800" y="286">5. SetHSIOM 改回 GPIO</text>
+    <text x="800" y="318">6. Read 按鈕控制 LED</text>
+    <text x="800" y="350">7. FastInit + DelayUs</text>
+  </g>
+  <line x1="800" y1="374" x2="1060" y2="374" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="800" y="402" fill="#3730a3" font-size="13" font-weight="bold">對應 RAR</text>
+  <text x="800" y="428" fill="#475569" font-size="12">03 · P16.0 LED</text>
+  <text x="800" y="452" fill="#475569" font-size="12">04 · 三顆 LED</text>
+  <text x="800" y="476" fill="#475569" font-size="12">05 / 06 · 按鈕輸入</text>
+</svg>

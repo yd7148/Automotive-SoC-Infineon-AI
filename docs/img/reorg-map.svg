@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#4338ca"/></linearGradient>
+  </defs>
+  <rect width="1120" height="480" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1120" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">教材重組對照｜舊資料夾 → 新歸檔</text>
+  <text x="1088" y="38" fill="#c7d2fe" font-size="13" text-anchor="end">2026-12-06</text>
+
+  <rect x="40" y="96" width="260" height="330" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="60" y="126" fill="#334155" font-size="16" font-weight="bold">2026-健行-infineon-edgeAI/</text>
+  <text x="60" y="158" fill="#64748b" font-size="13">day1/day1.docx</text>
+  <text x="60" y="182" fill="#64748b" font-size="13">day1/KIT... quick start.pdf</text>
+  <text x="60" y="206" fill="#64748b" font-size="13">day1/KIT... user guide.pdf</text>
+  <text x="60" y="230" fill="#64748b" font-size="13">00-軟體/MTB 1.7.1.exe</text>
+  <text x="60" y="254" fill="#64748b" font-size="13">關閉Win11.../0~4.png</text>
+  <text x="60" y="278" fill="#64748b" font-size="13">FFD51C87....jpg</text>
+  <text x="60" y="302" fill="#64748b" font-size="13">README.md</text>
+  <text x="60" y="352" fill="#b91c1c" font-size="13" font-weight="bold">移入／移除共 11 檔</text>
+  <text x="60" y="378" fill="#b91c1c" font-size="12">4 檔被 Git 偵測為 rename</text>
+  <text x="60" y="400" fill="#b91c1c" font-size="12">7 檔為 delete</text>
+
+  <path d="M300 168 L400 168" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M300 292 L400 292" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M300 360 L400 360" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+
+  <rect x="410" y="96" width="290" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="430" y="124" fill="#1e40af" font-size="15" font-weight="bold">Class01/day1/</text>
+  <text x="430" y="150" fill="#334155" font-size="13">day1.docx + 兩份 PDF</text>
+  <text x="430" y="174" fill="#334155" font-size="13">Agenda-FFD51C87....jpg</text>
+  <text x="430" y="198" fill="#64748b" font-size="12">第一堂自成完整單元</text>
+
+  <rect x="410" y="236" width="290" height="110" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="430" y="264" fill="#047857" font-size="15" font-weight="bold">Class02/day2/</text>
+  <text x="430" y="290" fill="#334155" font-size="13">day2.docx + 三張照片</text>
+  <text x="430" y="314" fill="#334155" font-size="13">四份 PDF（含英文檔名副本）</text>
+
+  <rect x="410" y="366" width="290" height="60" rx="10" fill="#fef2f2" stroke="#f87171" stroke-width="2"/>
+  <text x="430" y="392" fill="#b91c1c" font-size="14" font-weight="bold">移除：1.7.1 安裝檔、Win11 截圖</text>
+  <text x="430" y="414" fill="#b91c1c" font-size="12">操作說明已保留於 day1.md</text>
+
+  <rect x="740" y="96" width="340" height="330" rx="12" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+  <text x="760" y="126" fill="#3730a3" font-size="16" font-weight="bold">本次新增</text>
+  <text x="760" y="158" fill="#334155" font-size="13">Class01/day1.md（0.72 MB）</text>
+  <text x="760" y="182" fill="#334155" font-size="13">Class02/day2.md（2.75 MB）</text>
+  <text x="760" y="206" fill="#334155" font-size="13">Class03-2026-12-06/（7 檔）</text>
+  <text x="760" y="230" fill="#334155" font-size="13">code/（303 檔／94.8 MB）</text>
+  <text x="760" y="254" fill="#334155" font-size="13">四份 README + 三份 docs 更新</text>
+  <text x="760" y="278" fill="#334155" font-size="13">三張新 SVG</text>
+  <line x1="760" y1="300" x2="1060" y2="300" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="760" y="328" fill="#3730a3" font-size="14" font-weight="bold">不做去重</text>
+  <text x="760" y="354" fill="#475569" font-size="12">三份相同的 1.8.0 安裝檔</text>
+  <text x="760" y="378" fill="#475569" font-size="12">Class02 兩組相同 PDF</text>
+  <text x="760" y="404" fill="#64748b" font-size="12">延續 INDUSTRY-4.0 的單堂取用設計</text>
+</svg>

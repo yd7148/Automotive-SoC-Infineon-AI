@@ -1,41 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="380" viewBox="0 0 1180 380" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="420" viewBox="0 0 1180 420" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
     <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
   </defs>
-  <rect width="1180" height="380" fill="url(#bg)"/>
+  <rect width="1180" height="420" fill="url(#bg)"/>
   <text x="40" y="48" fill="#0f172a" font-size="24" font-weight="bold">課程時間軸｜車用 SoC × Infineon Edge AI</text>
-  <text x="40" y="76" fill="#475569" font-size="14">2026-11-21 ～ 11-29 · 三個教材群組 · 從環境前置到 GPIO 實作</text>
+  <text x="40" y="76" fill="#475569" font-size="14">2026-11-21 ～ 12-06 · 三堂課 + 原始碼封存 · 從環境前置到 GPIO 與 UART</text>
 
-  <line x1="70" y1="210" x2="1110" y2="210" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="70" y1="220" x2="1110" y2="220" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
 
   <g>
-    <circle cx="200" cy="210" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
-    <rect x="90" y="100" width="220" height="88" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
-    <text x="104" y="126" fill="#1e40af" font-size="15" font-weight="bold">健行 Day1</text>
-    <text x="104" y="150" fill="#334155" font-size="13">板卡介紹 · Win11 前置</text>
-    <text x="104" y="172" fill="#334155" font-size="13">MTB 1.7.1 安裝</text>
-    <text x="200" y="248" fill="#1e40af" font-size="14" font-weight="bold" text-anchor="middle">11 月上旬</text>
+    <circle cx="170" cy="220" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
+    <rect x="70" y="108" width="200" height="90" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="86" y="134" fill="#1e40af" font-size="15" font-weight="bold">健行 Day1（舊）</text>
+    <text x="86" y="158" fill="#334155" font-size="13">板卡 · Win11 前置</text>
+    <text x="86" y="180" fill="#334155" font-size="13">MTB 1.7.1 → 已移除</text>
+    <text x="170" y="258" fill="#1e40af" font-size="14" font-weight="bold" text-anchor="middle">11 月上旬</text>
   </g>
 
   <g>
-    <circle cx="560" cy="210" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
-    <rect x="430" y="262" width="260" height="94" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
-    <text x="444" y="288" fill="#1e40af" font-size="15" font-weight="bold">Class 01｜11-21／22</text>
-    <text x="444" y="312" fill="#334155" font-size="13">MTB 1.8.0 · error 991533</text>
-    <text x="444" y="334" fill="#334155" font-size="13">Eclipse mtw · Blinky</text>
-    <text x="560" y="190" fill="#1e40af" font-size="14" font-weight="bold" text-anchor="middle">環境建立</text>
+    <circle cx="440" cy="220" r="12" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+    <rect x="335" y="270" width="210" height="92" rx="10" fill="#fff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="351" y="296" fill="#5b21b6" font-size="15" font-weight="bold">Class 01</text>
+    <text x="351" y="320" fill="#334155" font-size="13">MTB 1.8.0 安裝</text>
+    <text x="351" y="342" fill="#334155" font-size="13">991533 修復 · Blinky</text>
+    <text x="440" y="248" fill="#5b21b6" font-size="14" font-weight="bold" text-anchor="middle">11-21／22</text>
   </g>
 
   <g>
-    <circle cx="920" cy="210" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
-    <rect x="800" y="100" width="250" height="88" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
-    <text x="814" y="126" fill="#1e40af" font-size="15" font-weight="bold">Class 02｜11-22／29</text>
-    <text x="814" y="150" fill="#334155" font-size="13">DEEPCRAFT · TFLM</text>
-    <text x="814" y="172" fill="#334155" font-size="13">VS Code · GPIO / SW1</text>
-    <text x="920" y="248" fill="#1e40af" font-size="14" font-weight="bold" text-anchor="middle">AI 與 GPIO</text>
+    <circle cx="720" cy="220" r="12" fill="#0891b2" stroke="#fff" stroke-width="3"/>
+    <rect x="615" y="108" width="210" height="92" rx="10" fill="#fff" stroke="#67e8f9" stroke-width="2"/>
+    <text x="631" y="134" fill="#0e7490" font-size="15" font-weight="bold">Class 02</text>
+    <text x="631" y="158" fill="#334155" font-size="13">DEEPCRAFT / TFLM</text>
+    <text x="631" y="180" fill="#334155" font-size="13">VS Code · GPIO / SW1</text>
+    <text x="720" y="258" fill="#0e7490" font-size="14" font-weight="bold" text-anchor="middle">11-22／29</text>
   </g>
 
-  <rect x="70" y="340" width="1040" height="26" rx="6" fill="#eff6ff"/>
-  <text x="86" y="358" fill="#1e3a8a" font-size="13">直播：youtube.com/live/VLFchBEuYNE　·　講義：drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo</text>
+  <g>
+    <circle cx="1000" cy="220" r="12" fill="#059669" stroke="#fff" stroke-width="3"/>
+    <rect x="895" y="270" width="210" height="92" rx="10" fill="#fff" stroke="#6ee7b7" stroke-width="2"/>
+    <text x="911" y="296" fill="#047857" font-size="15" font-weight="bold">Class 03</text>
+    <text x="911" y="320" fill="#334155" font-size="13">累積筆記 · UART 待辦</text>
+    <text x="911" y="342" fill="#334155" font-size="13">直播 kXXhhUJFgtk</text>
+    <text x="1000" y="248" fill="#047857" font-size="14" font-weight="bold" text-anchor="middle">12-06</text>
+  </g>
+
+  <rect x="250" y="378" width="680" height="32" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="590" y="400" fill="#92400e" font-size="13" font-weight="bold" text-anchor="middle">code/：六份 RAR 專案 + vs_code_02_led（11-29 ～ 12-06 持續封存）</text>
 </svg>
