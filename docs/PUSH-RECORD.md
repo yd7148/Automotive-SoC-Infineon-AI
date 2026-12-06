@@ -53,7 +53,15 @@ gh auth setup-git
 | `Class03-2026-12-06/` | 7 | 46.6 MB |
 | `docs/` | 12 | <0.1 MB |
 | 根目錄（`README.md`、`LICENSE`、`.gitignore`、`image.png`） | 4 | 0.5 MB |
-| **合計** | **355** | **約 289 MB** |
+| **合計（第二次推送後）** | **355** | **約 289 MB** |
+
+### 3.1 第三次推送：影片整合（2026-12-06）
+
+| 變更 | 內容 |
+| --- | --- |
+| 新增 | `docs/VIDEO-INDEX.md`（影片總表與查證方式）、`docs/img/video-map.svg`（影片對應圖） |
+| 修改 | 根 `README.md`、`Class01/02/03/README.md`、`code/README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`：加入播放清單 `PLQQS_pMMWPng` 與 5 支影片連結 |
+| 最終合計 | **357 檔／約 289 MB**，`docs/img/` 共 10 張 SVG，Mermaid 區塊 19 個 |
 
 單檔最大 40.64 MB < GitHub 100 MB 硬上限，無需 Git LFS。
 
@@ -86,7 +94,7 @@ git push origin main
 - `.gitignore` 新增 `**/build/`、`*.o`、`*.d`、`*.rsp`、`*.elf`、`*.hex`、`*.map`、`*.pyc`，並保留原有 `**/.metadata/`、`~$*`、`desktop.ini` 等規則。
 - `git add -A --dry-run` 顯示 323 新增、11 移除（Git 合併後為 7 刪除 + 4 重命名）。
 - 追蹤檔案中沒有 Eclipse 快取、Word 暫存檔或 `build/` 產物。
-- 8 份文件的 Mermaid 程式碼區塊成對（共 18 個區塊）、9 張 SVG 全部通過 XML 解析、Markdown 內部連結無無效目標。
+- 9 份文件的 Mermaid 程式碼區塊成對（共 19 個區塊）、10 張 SVG 全部通過 XML 解析、Markdown 內部連結無無效目標。
 
 ---
 
@@ -98,11 +106,11 @@ git push origin main
 | 遠端 HEAD | `git ls-remote origin main` | ✅ `7e3d99f66220e1d090f2234698e6e6e513e20fe3` |
 | 兩者一致 | 比對上面兩個 hash | ✅ 一致 |
 | 工作區乾淨 | `git status --short --branch` | ✅ `## main`，無修改 |
-| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ **355 檔** |
+| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ 第二次推送 **355 檔**；第三次推送 **357 檔**（10 張 SVG、19 份 Markdown） |
 | 遠端 README | GitHub Raw 抓取 | ✅ 可讀，繁中、三個 Mermaid 區塊完整 |
 | SVG 可讀 | GitHub Raw 抓取 `reorg-map.svg` | ✅ 以 `<svg` 開頭且完整（9 張皆通過本機 XML 解析） |
 | API 回傳 | `https://api.github.com/repos/yd7148/Automotive-SoC-Infineon-AI` | ✅ `full_name=yd7148/Automotive-SoC-Infineon-AI`、`default_branch=main`、`pushed_at=2026-12-06T01:48:24Z` |
-| Mermaid 區塊 | `grep -c mermaid` 檢查八份文件 | ✅ README 4、REPO-ANALYSIS 8、其餘六份各 1，合計 18 |
+| Mermaid 區塊 | `grep -c mermaid` 檢查九份文件 | ✅ README 4、REPO-ANALYSIS 9、其餘七份各 1，合計 19 |
 | 大型檔案完整性 | `Get-FileHash` 三份 1.8.0 安裝檔 | ✅ SHA256 前 16 碼皆 `D9D9E752EC82A563` |
 
 ---
@@ -116,6 +124,13 @@ git push origin main
 - **抽驗**：遠端 Raw README 與新繪製的 `docs/img/reorg-map.svg` 已實際抓取確認；三份 1.8.0 安裝檔 SHA256 一致，證明重複快照完整。
 - **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `7e3d99f` 為準。
 
+### 第三次推送（影片整合）
+
+- **內容提交**：`d68c0bc4f4dd9efa2972a05bcb090b72f972cde4`，推送輸出 `50687e4..d68c0bc  main -> main`（fast-forward）。
+- **同步檢驗**：本機／遠端 HEAD 皆為 `d68c0bc`，工作區 clean；`git ls-tree -r --name-only origin/main` 回傳 **357 檔**，其中 `docs/img/*.svg` 10 張、`*.md` 19 份。
+- **Raw 抽驗**：`docs/VIDEO-INDEX.md` 與 `Class03-2026-12-06/README.md` 已由 GitHub Raw 實際抓取，確認播放清單、5 支影片 ID 與「2 部無法播放」狀態如實呈現。
+- **查證來源**：播放清單以瀏覽器讀取頁面文字（`3 部影片・已隱藏 2 部無法播放的影片`）；影片標題與作者以 YouTube oEmbed 驗證；每日直播 ID 由三份筆記交叉確認。
+
 ---
 
 ## 7. 注意事項
@@ -126,4 +141,4 @@ git push origin main
 
 ---
 
-*最後更新：2026-12-06（完成第二次推送與完成後檢驗：355 檔、本機／遠端 HEAD 一致）*
+*最後更新：2026-12-06（完成第三次推送與完成後檢驗：357 檔、本機／遠端 HEAD 一致、影片已整合至各堂 README）*
