@@ -203,6 +203,37 @@ flowchart TB
 
 `day2.md` 中「P16.0 外接到實際的 LED 不會亮」不是單純接線錯誤，而是 BSP 將該腳位配置為相機 D0 的高阻抗輸入。解法是先用 `Cy_GPIO_SetDrivemode(GPIO_PRT16, 0, CY_GPIO_DM_STRONG_IN_OFF)` 改成強驅動輸出；同理，P17.4 預設給 TCPWM 使用，必須以 `Cy_GPIO_SetHSIOM` 改回 GPIO。這類「BSP 預設 vs. 課堂需求」的衝突，正是初學者最常卡住的地方，也是 `code/` 內六份 RAR 存在的價值——每一份都是一個可對照的 working snapshot。
 
+### 6.3 ADC／DAC／UART 延伸
+
+最新版 `Class03-2026-12-06.docx`（7.80 MB）在 `@Class03-2026-12-06` 之後補進了一整段類比輸入與通訊教學：從 ADC 基本原理到 Autonomous Analog 驅動，再到 UART 收發。這讓本 repo 的學習路徑從「數位 GPIO」延伸到「感知類比訊號 → MCU 處理 → 序列埠輸出」，也補上了先前筆記中標記「UART 讀取還沒做」的缺口。
+
+[![ADC／DAC／UART 流程](img/adc-dac-uart-flow.svg)](img/adc-dac-uart-flow.svg)
+
+```mermaid
+flowchart LR
+    S["感測器<br/>光敏 / LM35 / VR / 麥克風"] --> A["SAR ADC<br/>Vref 3.3V · 12-bit 0~4095"]
+    A --> F["軟體濾波<br/>簡單平均 / 移動平均 FILTER_SIZE=8"]
+    F --> U["Autonomous Analog<br/>Cy_AutAnalog_Init + Enable"]
+    U --> R["Cy_AutAnalog_SAR_IsBusy(0)<br/>SAR_ReadResult(...)"]
+    R --> P["UART printf<br/>ADC Counts = ..."]
+    P --> X["USB CH340 外接 UART"]
+    D["DAC：數位 → 類比輸出"] --> C["CM33_S 安全啟動<br/>__TZ_set_MSP_NS → NonSecure_ResetHandler"]
+```
+
+**關鍵公式與參數**（摘自筆記）：
+
+| 主題 | 內容 |
+| --- | --- |
+| 電壓 → ADC | `ADC_Value = Vin / Vref × (2^N - 1)`；Vref=3.3V、N=12 時 1.65V ≈ 2048 |
+| ADC → 電壓 | `Vin = ADC_Value / 4095 × 3.3V`；3000 ≈ 2.42V |
+| 安全限制 | ADC 腳位範圍 0～3.3V，不可直接接 5V／12V／24V／AC 110V |
+| 取樣率 | SPS（Samples Per Second）；溫度 1～10 Hz、光線／VR 10～100 Hz、音訊 8k/16k/44.1k Hz |
+| 濾波 | 16 點簡單平均；`FILTER_SIZE=8` 移動平均（`sum -= buffer[index]`） |
+| Autonomous Analog | `Cy_AutAnalog_Init(&autonomous_analog_init)` → `Cy_AutAnalog_Enable()` → `while (Cy_AutAnalog_SAR_IsBusy(0))` → `Cy_AutAnalog_SAR_ReadResult(...)` |
+| UART | `setvbuf(stdin/stdout, NULL, _IONBF, 0)`、`getchar()`、`printf("RX: %c\\r\\n", ch)`、`clearerr(stdin)` |
+
+> 筆記中 `SAR_INPUT_TYPE` 若編譯失敗，需搜尋 `cy_en_autanalog_sar_input_t` 並改用 `cy_autanalog_sar.h` 實際定義的 enum 名稱——這是另一個「官方標頭版本與講義不一致」的除錯提示，與 5.1 節的 991533 案例互相呼應。
+
 ---
 
 ## 7. 原始碼專案剖析

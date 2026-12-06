@@ -1,6 +1,6 @@
-# Class 03｜2026-12-06 第三堂課與程式封存
+# Class 03｜2026-12-06 第三堂課、類比輸入與 UART
 
-本資料夾是**第三堂課快照**。與前兩堂不同，本堂沒有新增 `day3/` 子資料夾，而是把累積筆記單獨成檔：前半沿用 `@2026-11-22-`、`@2026-11-29-Sunday` 的內容（直播、講義、DEEPCRAFT／TFLM、991533 修復、`Cy_GPIO_Inv`、SW1 腳位），末段以 `@Class03-2026-12-06` 標記當日重點。
+本資料夾是**第三堂課快照**。與前兩堂不同，本堂沒有新增 `day3/` 子資料夾，而是把累積筆記單獨成檔：前半沿用 `@2026-11-22-`、`@2026-11-29-Sunday` 的內容（直播、講義、DEEPCRAFT／TFLM、991533 修復、`Cy_GPIO_Inv`、SW1 腳位），末段以 `@Class03-2026-12-06` 標記當日重點——**ADC 類比輸入、DAC、UART 收發**。
 
 | 項目 | 內容 |
 | --- | --- |
@@ -10,6 +10,7 @@
 | 短網址 | http://www.powenko.com/?c=VFDLGi |
 | MTB 安裝教學 | https://youtu.be/tOk3Q9gtFdk |
 | 播放清單 | [車載系統系統晶片Infineon AI 通訊程式（PLQQS_pMMWPng）](https://www.youtube.com/playlist?list=PLQQS_pMMWPng) |
+| ADC／UART 補充 | [HackMD 7pSPFioBS5q1xiBN8X1ccQ](https://hackmd.io/7pSPFioBS5q1xiBN8X1ccQ?both) · [Ch13 ADC](https://hackmd.io/@PowenKo/HymrML4bfg) · [Ch14 DAC](https://hackmd.io/@PowenKo/SyIJ5Iubzx) · [Ch16 UART](https://hackmd.io/@PowenKo/Sy4-Wb9bMx) |
 
 ## 上課影片
 
@@ -25,7 +26,7 @@
 
 | 路徑 | 說明 |
 | --- | --- |
-| `Class03-2026-12-06.docx` | 累積筆記（5.94 MB）：含 `@Class03-2026-12-06` 段落、Immersive Translate、官方 BSP／範例連結、DEEPCRAFT AI Hub 資料量規則、991533 修復紀實、GPIO 片段；末段註記 **「UART 讀取還沒做」** |
+| `Class03-2026-12-06.docx` | 累積筆記（7.80 MB）：前段沿用前兩堂；`@Class03-2026-12-06` 起新增 ADC 觀念（Vref／12-bit／取樣率）、軟體濾波、Autonomous Analog SAR ADC 範例、DAC 與 UART 收發程式；仍保留「UART 讀取還沒做」的舊標記，後段已補上程式 |
 | `21-Backup/` | Launcher 設定快照（4 檔），與前兩堂相同 |
 | `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB，第三堂仍沿用同一份 1.8.0 安裝檔 |
 | `~$ass03-2026-12-06.docx` | Word 鎖定檔，依 `.gitignore` 排除，未上傳 |
@@ -36,13 +37,17 @@
 flowchart TB
     A["@2026-11-22 延續<br/>Live / 講義 / HackMD"] --> B["@2026-11-29 延續<br/>DEEPCRAFT / TFLM / GPIO"]
     B --> C["@Class03-2026-12-06<br/>Live kXXhhUJFgtk"]
-    C --> D["DEEPCRAFT / 資料量規則<br/>每類 ≥ 200 筆"]
-    C --> E["991533 修復紀實延續"]
-    C --> F["UART 讀取<br/>◐ 待辦"]
-    D --> G["code/ 六份 RAR<br/>與 vs_code_02_led"]
-    E --> G
+    C --> D["ADC 觀念<br/>Vref 3.3V · 12-bit 0~4095<br/>Vin / Vref × 4095"]
+    C --> E["取樣與濾波<br/>SPS · 簡單平均 · 移動平均"]
+    D --> F["Autonomous Analog<br/>Cy_AutAnalog_Init / Enable<br/>SAR_ReadResult → UART printf"]
+    E --> F
+    C --> G["DAC 輸出<br/>與 UART 收發<br/>setvbuf / getchar / printf"]
+    F --> H["code/ 六份 RAR<br/>與 vs_code_02_led"]
+    G --> H
 ```
 
-> 本資料夾的 README 先前誤植為 Class02 內容，已於本次整理更正。Class03 的價值在於「累積筆記的最終快照」：把前兩堂的除錯知識與第三堂的待辦放在同一份文件裡，適合用 `@` 關鍵字切段閱讀。
+[![ADC／DAC／UART 流程](../docs/img/adc-dac-uart-flow.svg)](../docs/img/adc-dac-uart-flow.svg)
 
-延伸閱讀：[README 第 6 節原始碼](../README.md#6-原始碼與範例)、[REPO-ANALYSIS 第 6 節 GPIO](../docs/REPO-ANALYSIS.md#6-gpio-實作解析從-blinky-到按鈕)、[GPIO 腳位圖](../docs/img/gpio-pin-map.svg)。
+> 本資料夾的 README 先前誤植為 Class02 內容，已於本次整理更正。Class03 的價值在於「累積筆記的最終快照」：把前兩堂的除錯知識、GPIO 腳位，以及第三堂的類比輸入與通訊範例放在同一份文件裡，適合用 `@` 關鍵字切段閱讀。
+
+延伸閱讀：[README 第 6 節原始碼](../README.md#6-原始碼與範例)、[REPO-ANALYSIS 第 6.3 節 ADC／DAC／UART](../docs/REPO-ANALYSIS.md#63-adcdacuart-延伸)、[GPIO 腳位圖](../docs/img/gpio-pin-map.svg)。

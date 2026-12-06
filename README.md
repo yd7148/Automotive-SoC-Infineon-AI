@@ -2,7 +2,7 @@
 
 [![倉庫結構](docs/img/repo-structure.svg)](docs/img/repo-structure.svg)
 
-本倉庫收錄 **2026-11-21 ～ 2026-12-06** 期間「Automotive SoC／Infineon PSoC™ Edge E84 AI Kit」課程的原始講義、筆記、板卡手冊、環境安裝截圖、韌體原始碼與 ModusToolbox™ 安裝程式。主題橫跨 **板卡與環境前置 → ModusToolbox 安裝與 Launcher 故障修復 → DEEPCRAFT／TFLM 邊緣 AI → VS Code＋GPIO 按鈕與 LED 實作 → RAR 專案封存**。
+本倉庫收錄 **2026-11-21 ～ 2026-12-06** 期間「Automotive SoC／Infineon PSoC™ Edge E84 AI Kit」課程的原始講義、筆記、板卡手冊、環境安裝截圖、韌體原始碼與 ModusToolbox™ 安裝程式。主題橫跨 **板卡與環境前置 → ModusToolbox 安裝與 Launcher 故障修復 → DEEPCRAFT／TFLM 邊緣 AI → VS Code＋GPIO 按鈕與 LED 實作 → ADC／DAC／UART 類比輸入與序列通訊 → RAR 專案封存**。
 
 文件體例參考 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0)：根目錄 README 做「索引與導覽」，`docs/` 存放教材地圖、推送紀錄與解析報告，`docs/img/` 存放 SVG 圖表，各堂課資料夾與 `code/` 各自附 README。
 
@@ -45,8 +45,9 @@ flowchart LR
         D1["累積筆記 @Class03<br/>UART 讀取尚未完成"]
         D2["code/ 原始碼<br/>RAR 專案 + vs_code_02_led"]
         D3["六份 GPIO 練習<br/>由 IDE 到 VS Code"]
+        D4["ADC／DAC／UART<br/>SAR、濾波、printf 收發"]
     end
-    A0 --> A1 --> A2 --> B1 --> B2 --> B3 --> C1 --> C2 --> C3 --> D1 --> D2 --> D3
+    A0 --> A1 --> A2 --> B1 --> B2 --> B3 --> C1 --> C2 --> C3 --> D1 --> D2 --> D3 --> D4
 ```
 
 ```mermaid
@@ -190,6 +191,8 @@ flowchart LR
 
 [![GPIO 腳位對應](docs/img/gpio-pin-map.svg)](docs/img/gpio-pin-map.svg)
 
+[![ADC／DAC／UART 流程](docs/img/adc-dac-uart-flow.svg)](docs/img/adc-dac-uart-flow.svg)
+
 ### 5.2 工具對照
 
 | 工具 | 用途 | 相關檔案 |
@@ -201,6 +204,8 @@ flowchart LR
 | TensorFlow Lite for Microcontrollers | MCU 端推論 | 筆記中的 TFLM 連結 |
 | KitProg3 | 板載燒錄與除錯 | `KIT_PSE84_AI user guide.pdf` |
 | MobaXterm | 序列埠／終端機 | `day1.md` |
+| Autonomous Analog／SAR ADC | 類比輸入、12-bit 轉換、軟體濾波 | `Class03-2026-12-06.docx`、`cy_autanalog*.h` |
+| USB CH340 | 外接 UART 序列通訊 | Class03 筆記 Ch16 |
 | 7-Zip／WinRAR | 解開 `code/` 內六份 `.rar` 專案 | `code/*/*.rar` |
 
 ---
@@ -274,7 +279,7 @@ flowchart TB
 ```
 
 - **分支策略**：單一 `main` 分支，線性提交；本次整理為第二次教材推送。
-- **入庫規模**：約 **357 檔／289 MB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案、完整 MTB 專案原始碼與影片索引）。
+- **入庫規模**：約 **358 檔／290 MB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案、完整 MTB 專案原始碼、影片索引與類比輸入解析）。
 - **排除項目**：Eclipse／EBWebView `.metadata/`（含 Cookies／Login Data）、Word 鎖定與暫存檔、`desktop.ini`、Python 快取，以及 `code/vs_code_02_led/build/` 內 1,704 個可重建產物（約 51 MB）。
 - **大型檔案**：單檔最大 40.64 MB < GitHub 100 MB 硬上限，未使用 Git LFS。
 - **授權**：本機無 Git／gh，使用 MinGit 可攜版＋GitHub Device Flow；詳見 [docs/PUSH-RECORD.md](docs/PUSH-RECORD.md)。
@@ -300,6 +305,7 @@ flowchart TB
 | [docs/img/gpio-pin-map.svg](docs/img/gpio-pin-map.svg) | GPIO 腳位與按鈕／LED 對應圖 |
 | [docs/img/code-archive-map.svg](docs/img/code-archive-map.svg) | `code/` 專案封存與原始碼結構圖 |
 | [docs/img/video-map.svg](docs/img/video-map.svg) | 播放清單與各堂資料夾對應圖 |
+| [docs/img/adc-dac-uart-flow.svg](docs/img/adc-dac-uart-flow.svg) | ADC／DAC／UART 與 Autonomous Analog 流程圖 |
 | [docs/img/setup-repair-flow.svg](docs/img/setup-repair-flow.svg) | error 991533 修復流程圖 |
 | [Class01-2026-11-22/README.md](Class01-2026-11-22/README.md) | Class 01 導覽 |
 | [Class02-2026-11-29/README.md](Class02-2026-11-29/README.md) | Class 02 導覽 |
@@ -308,4 +314,4 @@ flowchart TB
 
 ---
 
-*文件最後更新：2026-12-06（整合播放清單與上課影片：新增 `docs/VIDEO-INDEX.md` 與 `video-map.svg`，各堂 README 附影片連結；約 357 檔／289 MB 入庫）*
+*文件最後更新：2026-12-06（Class03 筆記新增 ADC／DAC／UART：更新解析與 `adc-dac-uart-flow.svg`；約 358 檔／290 MB 入庫）*

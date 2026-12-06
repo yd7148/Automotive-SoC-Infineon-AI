@@ -1,6 +1,6 @@
 # 教材地圖（COURSE MAP）
 
-本檔是 [README.md](../README.md) 的逐檔索引：列出本次整理後入庫的約 **357 個檔案**、用途、新舊路徑對照、技能矩陣、影片索引與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
+本檔是 [README.md](../README.md) 的逐檔索引：列出本次整理後入庫的約 **358 個檔案**、用途、新舊路徑對照、技能矩陣、影片索引與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
 
 [![教材重組對照](img/reorg-map.svg)](img/reorg-map.svg)
 
@@ -49,7 +49,7 @@
 | 檔案 | 大小 | 類型 | 用途 |
 | --- | --- | --- | --- |
 | `README.md` | — | 導覽 | 第三堂導覽（直播 `kXXhhUJFgtk`、與前兩堂的差異） |
-| `Class03-2026-12-06.docx` | 5.94 MB | 筆記 | 累積筆記：前段沿用 11-22／11-29 內容，末段 `@Class03-2026-12-06` 記錄直播、講義、短網址；註記「UART 讀取還沒做」 |
+| `Class03-2026-12-06.docx` | 7.80 MB | 筆記 | 累積筆記：前段沿用 11-22／11-29；`@Class03-2026-12-06` 起新增 ADC 觀念（Vref／12-bit／SPS）、軟體濾波、Autonomous Analog SAR ADC、DAC 與 UART 收發範例 |
 | `21-Backup/*`（4 檔） | <0.01 MB | 設定備份 | Launcher 設定快照 |
 | `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB | 安裝檔 | 第三堂仍沿用同一份 1.8.0 安裝檔 |
 
@@ -80,7 +80,7 @@
 | `docs/REPO-ANALYSIS.md` | 技術解析 |
 | `docs/PUSH-RECORD.md` | 推送與驗證紀錄 |
 | `docs/VIDEO-INDEX.md` | 播放清單與 5 支影片的資料夾對應、查證方式 |
-| `docs/img/*.svg`（10 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、程式專案、修復流程、影片對應 |
+| `docs/img/*.svg`（11 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、ADC／DAC／UART、程式專案、修復流程、影片對應 |
 
 ---
 
@@ -115,9 +115,11 @@
 | TensorFlow Lite Micro | ● | ● | | | Class01／Class02 筆記 |
 | GPIO／按鈕／LED 實作 | ● | ● | | ● | `day2.md`、六份 RAR、`vs_code_02_led/` |
 | 資料收集規範（每類 ≥200 筆） | ● | | ● | | Class01／Class03 筆記 |
-| UART 讀取 | | | ◐ | | Class03 註記「還沒做」 |
+| ADC 類比輸入／SAR | | | ● | | Class03 筆記、`adc-dac-uart-flow.svg` |
+| DAC 類比輸出 | | | ● | | Class03 筆記（Ch14） |
+| UART 收發／printf | | ● | ● | | `day2.md`、Class03 筆記（Ch16） |
 
-> ● 已實作／已記錄；◐ 僅提及待辦。
+> ● 已實作／已記錄；Class03 早段仍保留「UART 讀取還沒做」的舊標記，但後段已補上完整收發程式，故列為 ●。
 
 ---
 
@@ -130,8 +132,9 @@ flowchart TB
     C --> D["4. Class02/day2.md<br/>Edge AI + GPIO + 按鈕"]
     D --> E["5. docs/img/gpio-pin-map.svg<br/>腳位對應"]
     E --> F["6. code/README.md + vs_code_02_led/<br/>對照課堂程式"]
-    F --> G["7. Class03-2026-12-06.docx<br/>末段 @Class03 與待辦"]
-    G --> H["8. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
+    F --> G["7. Class03-2026-12-06.docx<br/>@Class03：ADC／DAC／UART"]
+    G --> I["8. docs/img/adc-dac-uart-flow.svg<br/>類比輸入與序列輸出"]
+    I --> H["9. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
 ```
 
 ---
