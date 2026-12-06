@@ -11,7 +11,7 @@
 | 本機目錄 | `D:\Automotive-SoC-Infineon AI` | 同左 |
 | `git` | 不在 PATH | 改用 `C:\Users\User\AppData\Local\Temp\opencode\mingit\cmd\git.exe`（2.56.1.windows.1） |
 | `gh` | 不在 PATH | 可攜版 2.106.0（2026-11-25），已登入 `yd7148` |
-| 遠端 | 初始為空，建立後推送 | 已存在，HEAD `2aaccdc39126db7ce6f8b3738cf7639e6739e3b6` |
+| 遠端 | 初始為空，建立後推送 | 原有 HEAD `2aaccdc39126db7ce6f8b3738cf7639e6739e3b6` |
 | 分支 | `main` | `main`（線性） |
 
 > repo 中繼資料：id `1476382753`、MIT license、public、建立於 2026-11-29。
@@ -40,20 +40,20 @@ gh auth setup-git
 | --- | ---: | --- |
 | 新增／修改 | 323 | `Class01/day1.md` + `day1/`、`Class02/day2.md` + `day2/`、`Class03/`、`code/`、四份 README、三份 `docs/*.md`、九張 SVG、`.gitignore` |
 | 刪除 | 7 | 舊 `2026-健行-infineon-edgeAI/` 的 README、議程圖、五張 Win11 截圖 |
-| 重命名（Git 自動偵測） | 4 | `day1.docx` 與兩份 PDF、`FFD51C87....jpg` 移入 `Class01/day1/` 與 `Class01/` |
+| 重命名（Git 自動偵測） | 4 | `day1.docx`、兩份 PDF、`1.7.1 → Class03 的 1.8.0` 安裝檔 |
 | 排除 | 1,704 + 約 1,218 | `code/vs_code_02_led/build/` 建置產物、各堂 `.metadata/` 工作區快取 |
 
-入庫統計（推送前索引）：
+入庫統計：
 
 | 群組 | 檔案數 | 大小 |
 | --- | ---: | ---: |
-| `code/` | 302 → 303 | 94.8 MB |
+| `code/` | 303 | 94.8 MB |
 | `Class02-2026-11-29/` | 16 | 86.1 MB |
 | `Class01-2026-11-22/` | 13 | 60.8 MB |
 | `Class03-2026-12-06/` | 7 | 46.6 MB |
-| `docs/` | 9 → 12 | <0.1 MB |
+| `docs/` | 12 | <0.1 MB |
 | 根目錄（`README.md`、`LICENSE`、`.gitignore`、`image.png`） | 4 | 0.5 MB |
-| **合計** | **351 → 355** | **288.8 → 約 289 MB** |
+| **合計** | **355** | **約 289 MB** |
 
 單檔最大 40.64 MB < GitHub 100 MB 硬上限，無需 Git LFS。
 
@@ -69,7 +69,7 @@ $env:PATH = "$env:LOCALAPPDATA\Temp\opencode\mingit\cmd;$env:LOCALAPPDATA\Temp\o
 git fetch origin
 git status --short --branch
 
-# 2. 盤點後分批／一次暫存（本次已逐項確認，統一 add）
+# 2. 盤點後暫存
 git -c core.quotepath=false add -A
 git -c core.quotepath=false status --short | Select-Object -First 40
 
@@ -86,29 +86,35 @@ git push origin main
 - `.gitignore` 新增 `**/build/`、`*.o`、`*.d`、`*.rsp`、`*.elf`、`*.hex`、`*.map`、`*.pyc`，並保留原有 `**/.metadata/`、`~$*`、`desktop.ini` 等規則。
 - `git add -A --dry-run` 顯示 323 新增、11 移除（Git 合併後為 7 刪除 + 4 重命名）。
 - 追蹤檔案中沒有 Eclipse 快取、Word 暫存檔或 `build/` 產物。
-- `docs/img/` 內 SVG 都以 `<svg` 開頭，Mermaid 程式碼區塊成對。
+- 8 份文件的 Mermaid 程式碼區塊成對（共 18 個區塊）、9 張 SVG 全部通過 XML 解析、Markdown 內部連結無無效目標。
 
 ---
 
-## 5. 檢核清單
+## 5. 檢核清單（完成後檢驗）
 
 | 檢查項 | 方法 | 結果 |
 | --- | --- | --- |
-| 本機 HEAD | `git rev-parse HEAD` | *待填入* |
-| 遠端 HEAD | `git ls-remote origin main` | *待填入* |
-| 兩者一致 | 比對上面兩個 hash | *待填入* |
-| 工作區乾淨 | `git status --short --branch` | *待填入* |
-| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | *待填入* |
-| 遠端 README | GitHub Raw 抓取 | *待填入* |
-| SVG 可讀 | GitHub Raw 抓取新舊 SVG | *待填入* |
-| API 回傳 | `https://api.github.com/repos/yd7148/Automotive-SoC-Infineon-AI` | *待填入* |
-| Mermaid 區塊 | `grep -c mermaid` 檢查八份文件 | *待填入* |
+| 本機 HEAD（內容提交） | `git rev-parse HEAD` | ✅ `7e3d99f66220e1d090f2234698e6e6e513e20fe3` |
+| 遠端 HEAD | `git ls-remote origin main` | ✅ `7e3d99f66220e1d090f2234698e6e6e513e20fe3` |
+| 兩者一致 | 比對上面兩個 hash | ✅ 一致 |
+| 工作區乾淨 | `git status --short --branch` | ✅ `## main`，無修改 |
+| 遠端檔案數 | `git ls-tree -r --name-only origin/main` | ✅ **355 檔** |
+| 遠端 README | GitHub Raw 抓取 | ✅ 可讀，繁中、三個 Mermaid 區塊完整 |
+| SVG 可讀 | GitHub Raw 抓取 `reorg-map.svg` | ✅ 以 `<svg` 開頭且完整（9 張皆通過本機 XML 解析） |
+| API 回傳 | `https://api.github.com/repos/yd7148/Automotive-SoC-Infineon-AI` | ✅ `full_name=yd7148/Automotive-SoC-Infineon-AI`、`default_branch=main`、`pushed_at=2026-12-06T01:48:24Z` |
+| Mermaid 區塊 | `grep -c mermaid` 檢查八份文件 | ✅ README 4、REPO-ANALYSIS 8、其餘六份各 1，合計 18 |
+| 大型檔案完整性 | `Get-FileHash` 三份 1.8.0 安裝檔 | ✅ SHA256 前 16 碼皆 `D9D9E752EC82A563` |
 
 ---
 
 ## 6. 驗證紀錄
 
-*待推送後填入：commit hash、推送輸出、Raw 抓取結果、API `pushed_at`、最終檔案數。*
+- **推送輸出**：`2aaccdc..7e3d99f  main -> main`（fast-forward）。
+- **歷史**：`2aaccdc` ← `7e3d99f`（線性，第二次教材提交）。遠端 HEAD 與本機 HEAD hash 完全相同，工作區 clean。
+- **內容**：355 檔／約 289 MB；包含 3 份 40.64 MB 安裝檔、六份 RAR 專案、`vs_code_02_led` 295 檔原始碼、9 張 SVG 與 8 份導覽／解析文件。
+- **排除**：Eclipse／EBWebView `.metadata/`（約 1,218 檔）、`build/`（1,704 檔／約 51 MB）、Word 暫存檔與 `desktop.ini`，均未進版控。
+- **抽驗**：遠端 Raw README 與新繪製的 `docs/img/reorg-map.svg` 已實際抓取確認；三份 1.8.0 安裝檔 SHA256 一致，證明重複快照完整。
+- **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `7e3d99f` 為準。
 
 ---
 
@@ -116,8 +122,8 @@ git push origin main
 
 - `git push` 的進度訊息走 stderr，PowerShell 可能顯示為 ErrorRecord；**不要只看退出碼**，必須比對 `git ls-remote origin main` 與 `git rev-parse HEAD`。
 - 日後若再新增 Eclipse 工作區，請確認 `.metadata/` 仍被忽略；若新增 ModusToolbox 專案，`build/` 也應維持忽略。
-- Google Drive 講義資料夹需登入／JavaScript 才能列檔；本機 `day1/`、`day2/`、`Class03` 內的 DOCX／PDF 為課堂當日快照，做為離線依據。
+- Google Drive 講義資料夾需登入／JavaScript 才能列檔；本機 `day1/`、`day2/`、`Class03` 內的 DOCX／PDF 為課堂當日快照，做為離線依據。
 
 ---
 
-*最後更新：2026-12-06（教材重組推送流程建立，驗證結果待填）*
+*最後更新：2026-12-06（完成第二次推送與完成後檢驗：355 檔、本機／遠端 HEAD 一致）*
