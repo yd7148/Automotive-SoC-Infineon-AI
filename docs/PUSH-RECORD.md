@@ -1,6 +1,6 @@
 # 推送紀錄（PUSH RECORD）
 
-本檔記錄把本機 `D:\Automotive-SoC-Infineon AI` 上傳到 [`yd7148/Automotive-SoC-Infineon-AI`](https://github.com/yd7148/Automotive-SoC-Infineon-AI) 的流程、指令與驗證結果。流程參考 `github-skill-sync` skill 的「沒有 Git／gh 也能推」章節；本次為**第二次教材推送**（教材重組）。
+本檔記錄把本機 `D:\Automotive-SoC-Infineon AI` 上傳到 [`yd7148/Automotive-SoC-Infineon-AI`](https://github.com/yd7148/Automotive-SoC-Infineon-AI) 的流程、指令與驗證結果。流程參考 `github-skill-sync` skill 與 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的體例；歷次推送：首次（2026-11-29 導入）→ 第二次（2026-12-06 教材重組）→ 第三次（影片整合）→ 第四次（Class03 ADC／DAC／UART）→ **第五次（2026-12-13 Class04 USB HID，本檔第 3.3／6 節）**。
 
 ---
 
@@ -80,7 +80,7 @@ gh auth setup-git
 | --- | --- |
 | 新增 | `Class04-2026-12-13/Class04-2026-12-13.docx`（7.92 MB，Class03 DOCX 超集：段落 529 → 546、只有新增）、`Class04-2026-12-13/README.md`、`Class03-2026-12-06/day3.md`（DOCX Markdown 版，2.16 MB）、`docs/img/class04-usb-hid-flow.svg`（第 12 張 SVG） |
 | 修改 | 根 `README.md`、`Class03/README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`（新增 6.4 節 USB HID）、`docs/VIDEO-INDEX.md`（新增 Class04 直播 `kY3t5c0mj9I`）、`docs/img/course-timeline.svg`、`repo-structure.svg`、`video-map.svg`（時間軸／結構／影片圖補 Class04） |
-| 驗證前合計 | **362 檔**（358＋4 新增），`docs/img/` 共 12 張 SVG（實際總大小以推送後 `git ls-tree` 為準回填） |
+| 推送後合計 | **362 檔／315,460,585 bytes（300.8 MiB）**（358＋4 新增），`docs/img/` 共 12 張 SVG，9 份文件 Mermaid 共 22 區塊；單檔最大仍為 40.64 MB 安裝檔 |
 | 排除 | `Class04-2026-12-13/~$ass04-2026-12-13.docx`（Word 鎖定檔，編輯中），依既有 `~$*` 規則排除 |
 
 ---
@@ -156,6 +156,14 @@ git push origin main
 - **Raw 抽驗**：`Class03-2026-12-06/README.md` 與 `docs/img/adc-dac-uart-flow.svg` 已由 GitHub Raw 抓取確認內容完整。
 - **內容查證**：以 DOCX XML 解析比對新舊文字，確認新增段落包含 ADC 公式、12-bit 範圍、SPS、16 點平均、`FILTER_SIZE=8` 移動平均、`Cy_AutAnalog_*` 與 `setvbuf/getchar/printf` 的 UART 收發範例。
 
+### 第五次推送（Class04 USB HID）
+
+- **內容提交**：`1e287f772292591fcd8ccd197f4e0973fcc7eb41`，推送輸出 `ea90042..1e287f7  main -> main`（fast-forward）。
+- **同步檢驗**：本機／遠端 HEAD 皆為 `1e287f7`，工作區 clean；`git ls-tree -r --name-only origin/main` 回傳 **362 檔**（315,460,585 bytes，300.8 MiB），其中 `docs/img/*.svg` 12 張、Mermaid 區塊 22 個、`.md` 21 份（含專案內嵌 README）；排除檢查（`.metadata`／`build/`／`~$`／`desktop.ini`）為空。
+- **Raw 抽驗**：`Class04-2026-12-13/README.md`、`docs/img/class04-usb-hid-flow.svg`、`docs/img/course-timeline.svg`、`README.md`、`docs/VIDEO-INDEX.md` 已由 GitHub Raw 實際抓取（皆 HTTP 200，SVG 以 `<svg` 開頭完整）。
+- **內容查證**：Class04 DOCX 以 `word/document.xml` 逐段比對 Class03 DOCX（529 → 546 段，只增不減），新增為 `@2026-12-13-Class04` 段落：直播 `kY3t5c0mj9I`、Kit-17 USB HID 滑鼠、Kit-18 USB HID 錄音、cm33_s → cm33_ns → cm55 順序與官方錄音範例；影片標題以 YouTube oEmbed 實測（`202611213-infineon-day4`，Powen Ko）。
+- **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `1e287f7`（＋本紀錄提交）為準。
+
 ---
 
 ## 7. 注意事項
@@ -166,4 +174,4 @@ git push origin main
 
 ---
 
-*最後更新：2026-12-06（完成第四次推送與完成後檢驗：358 檔、本機／遠端 HEAD 一致、Class03 ADC／DAC／UART 已解析入庫）*
+*最後更新：2026-12-13（完成第五次推送與完成後檢驗：362 檔／300.8 MiB、本機／遠端 HEAD 一致、Class04 USB HID 與 `day3.md` 已解析入庫）*
