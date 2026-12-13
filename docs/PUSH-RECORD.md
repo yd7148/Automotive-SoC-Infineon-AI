@@ -74,6 +74,15 @@ gh auth setup-git
 
 單檔最大 40.64 MB < GitHub 100 MB 硬上限，無需 Git LFS。
 
+### 3.3 第五次推送：Class04 USB HID（2026-12-13）
+
+| 變更 | 內容 |
+| --- | --- |
+| 新增 | `Class04-2026-12-13/Class04-2026-12-13.docx`（7.92 MB，Class03 DOCX 超集：段落 529 → 546、只有新增）、`Class04-2026-12-13/README.md`、`Class03-2026-12-06/day3.md`（DOCX Markdown 版，2.16 MB）、`docs/img/class04-usb-hid-flow.svg`（第 12 張 SVG） |
+| 修改 | 根 `README.md`、`Class03/README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`（新增 6.4 節 USB HID）、`docs/VIDEO-INDEX.md`（新增 Class04 直播 `kY3t5c0mj9I`）、`docs/img/course-timeline.svg`、`repo-structure.svg`、`video-map.svg`（時間軸／結構／影片圖補 Class04） |
+| 驗證前合計 | **362 檔**（358＋4 新增），`docs/img/` 共 12 張 SVG（實際總大小以推送後 `git ls-tree` 為準回填） |
+| 排除 | `Class04-2026-12-13/~$ass04-2026-12-13.docx`（Word 鎖定檔，編輯中），依既有 `~$*` 規則排除 |
+
 ---
 
 ## 4. 上傳步驟

@@ -27,6 +27,7 @@
 | 路徑 | 說明 |
 | --- | --- |
 | `Class03-2026-12-06.docx` | 累積筆記（7.80 MB）：前段沿用前兩堂；`@Class03-2026-12-06` 起新增 ADC 觀念（Vref／12-bit／取樣率）、軟體濾波、Autonomous Analog SAR ADC 範例、DAC 與 UART 收發程式；仍保留「UART 讀取還沒做」的舊標記，後段已補上程式 |
+| `day3.md` | 本 DOCX 的 Markdown 轉換版（2.16 MB，2026-12-13 補入）：含 ADC（Ch13）／DAC（Ch14）／UART（Ch16）／USB HID（Ch17／18）HackMD 連結與完整程式碼，內嵌 base64 截圖；與 `day1.md`／`day2.md` 體例一致 |
 | `21-Backup/` | Launcher 設定快照（4 檔），與前兩堂相同 |
 | `ModusToolboxSetupInstaller_1.8.0.1783_windows_x64_signed.exe` | 40.64 MB，第三堂仍沿用同一份 1.8.0 安裝檔 |
 | `~$ass03-2026-12-06.docx` | Word 鎖定檔，依 `.gitignore` 排除，未上傳 |

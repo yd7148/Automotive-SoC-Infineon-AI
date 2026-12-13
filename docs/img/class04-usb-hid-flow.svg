@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1180" height="580" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1180" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">Class04｜USB HID 滑鼠／錄音 與多核心啟動順序</text>
+  <text x="1148" y="38" fill="#a5f3fc" font-size="13" text-anchor="end">@2026-12-13-Class04 · Live kY3t5c0mj9I</text>
+
+  <rect x="40" y="88" width="330" height="120" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="60" y="116" fill="#1e40af" font-size="15" font-weight="bold">Kit-17｜USB HID 滑鼠 1</text>
+  <text x="60" y="144" fill="#334155" font-size="13">HackMD @PowenKo/r1KFPFzgmx</text>
+  <text x="60" y="168" fill="#334155" font-size="13">板子列舉為 HID 人類介面裝置</text>
+  <text x="60" y="192" fill="#64748b" font-size="12">電腦端以滑鼠驅動辨識，無需另裝驅動</text>
+
+  <rect x="40" y="228" width="330" height="140" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="60" y="256" fill="#047857" font-size="15" font-weight="bold">Kit-18｜USB HID 錄音</text>
+  <text x="60" y="284" fill="#334155" font-size="13">HackMD @PowenKo/H1VDuFzgmg</text>
+  <text x="60" y="308" fill="#334155" font-size="13">官方範例：mtb-example-psoc-edge-</text>
+  <text x="60" y="332" fill="#334155" font-size="13">usb-device-audio-recorder</text>
+  <text x="60" y="354" fill="#64748b" font-size="12">麥克風 → USB 裝置音訊 → 電腦端</text>
+
+  <path d="M370 148 L440 148" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M370 298 L440 298" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="450" y="88" width="270" height="280" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="470" y="116" fill="#5b21b6" font-size="15" font-weight="bold">Code 執行順序（筆記明記）</text>
+  <rect x="470" y="132" width="230" height="62" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="484" y="156" fill="#5b21b6" font-size="13" font-weight="bold">1. cm33_s 安全專案</text>
+  <text x="484" y="178" fill="#475569" font-size="12">安全啟動 · 信任域設定</text>
+  <path d="M585 194 L585 212" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="470" y="214" width="230" height="62" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="484" y="238" fill="#5b21b6" font-size="13" font-weight="bold">2. cm33_ns 非安全應用</text>
+  <text x="484" y="260" fill="#475569" font-size="12">主控 · Cy_SysEnableCM55()</text>
+  <path d="M585 276 L585 294" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="470" y="296" width="230" height="62" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="484" y="320" fill="#5b21b6" font-size="13" font-weight="bold">3. cm55 應用程式</text>
+  <text x="484" y="342" fill="#475569" font-size="12">AI 推論 / USB 裝置主體</text>
+
+  <path d="M720 220 L790 220" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="800" y="88" width="340" height="170" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="820" y="116" fill="#92400e" font-size="15" font-weight="bold">PSoC Edge E84｜USB Device</text>
+  <text x="820" y="144" fill="#334155" font-size="13">USB 列舉（Enumeration）</text>
+  <text x="820" y="168" fill="#334155" font-size="13">HID 描述符 / 音訊端點</text>
+  <text x="820" y="192" fill="#334155" font-size="13">CM55_APP_BOOT_ADDR 必須同步</text>
+  <text x="820" y="216" fill="#64748b" font-size="12">記憶體配置變更時（見 REPO-ANALYSIS 2.1）</text>
+  <line x1="820" y1="232" x2="1120" y2="232" stroke="#fde68a" stroke-width="2"/>
+  <text x="820" y="254" fill="#92400e" font-size="12" font-weight="bold">順序不可倒：cm33_s 先行，cm55 殿後</text>
+
+  <path d="M970 258 L970 310" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="800" y="318" width="340" height="120" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+  <text x="820" y="346" fill="#9d174d" font-size="15" font-weight="bold">電腦端 Host 辨識</text>
+  <text x="820" y="374" fill="#334155" font-size="13">滑鼠：指標移動 / 按鍵事件</text>
+  <text x="820" y="398" fill="#334155" font-size="13">錄音：音訊輸入裝置</text>
+  <text x="820" y="422" fill="#64748b" font-size="12">Edge AI 前置：感測 → 模型 → 推論</text>
+
+  <rect x="40" y="470" width="1100" height="80" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="60" y="498" fill="#3730a3" font-size="14" font-weight="bold">通訊介面演進（Class01 → Class04）</text>
+  <text x="60" y="524" fill="#334155" font-size="13">GPIO（數位） → ADC／DAC（類比） → UART（序列，CH340） → USB Device / HID（標準裝置列舉）</text>
+</svg>

@@ -13,7 +13,7 @@
 | 維度 | 本 repo | 參考 repo（INDUSTRY-4.0） |
 | --- | --- | --- |
 | 領域 | 車用 SoC／Edge AI／MCU | 工業 4.0／PLC／機電整合／物聯網 |
-| 時間跨度 | 2026-11-21 ～ 12-06（三堂課＋`code/`） | 2026-08-25 ～ 11-26（30 堂） |
+| 時間跨度 | 2026-11-21 ～ 12-13（四堂課＋`code/`） | 2026-08-25 ～ 11-26（30 堂） |
 | 載體 | KIT_PSE84_AI（PSE846GPS2DBZC4A） | FX5U／DVP-PLC、Node-RED、YOLO、MySQL |
 | 工具鏈 | ModusToolbox、Eclipse `mtw`、VS Code、DEEPCRAFT、TFLM | GX Works3、ISPSoft、Node-RED、Mosquitto、MySQL |
 | 檔案型態 | DOCX 筆記、PDF 手冊、Markdown、RAR 專案、C 原始碼、EXE 安裝檔 | GX3、PDF、DOC、JSON 流程、Python |
@@ -234,6 +234,39 @@ flowchart LR
 
 > 筆記中 `SAR_INPUT_TYPE` 若編譯失敗，需搜尋 `cy_en_autanalog_sar_input_t` 並改用 `cy_autanalog_sar.h` 實際定義的 enum 名稱——這是另一個「官方標頭版本與講義不一致」的除錯提示，與 5.1 節的 991533 案例互相呼應。
 
+### 6.4 USB HID 滑鼠與錄音（Class04）
+
+Class04 筆記（`@2026-12-13-Class04`，直播 `kY3t5c0mj9I`）把通訊介面從 UART（Class03）推進到 **USB Device**：板子不再只是被動序列埠，而是以標準 USB 裝置形態向電腦列舉。這是「週邊通訊」章節的自然終點，也是 Edge AI 音訊感測落地前的前置步驟。
+
+[![USB HID 與多核心啟動流程](img/class04-usb-hid-flow.svg)](img/class04-usb-hid-flow.svg)
+
+```mermaid
+sequenceDiagram
+    participant S as proj_cm33_s<br/>CM33 安全
+    participant N as proj_cm33_ns<br/>CM33 非安全
+    participant M as proj_cm55<br/>CM55
+    participant USB as USB Device<br/>HID / Audio
+    participant HOST as 電腦 Host
+    S->>S: 安全啟動 · 信任域/分區設定
+    S->>N: 切換非安全域 __TZ_set_MSP_NS
+    N->>N: cybsp_init · 周邊初始化
+    N->>M: Cy_SysEnableCM55(CM55_APP_BOOT_ADDR)
+    M->>USB: 載入 USB Device 應用
+    USB->>HOST: 列舉（HID 滑鼠 / 音訊錄音）
+    HOST-->>USB: 辨識為滑鼠 / 麥克風輸入裝置
+```
+
+| 項目 | 內容 | 來源 |
+| --- | --- | --- |
+| Kit-17 USB HID 滑鼠 1 | 板子列舉為 HID，電腦端以標準滑鼠驅動使用 | HackMD `r1KFPFzgmx`、Class04 筆記 |
+| Kit-18 USB HID 錄音 | 麥克風音訊以 USB 裝置路徑送出 | HackMD `H1VDuFzgmg` |
+| 官方範例 | `mtb-example-psoc-edge-usb-device-audio-recorder` | github.com/Infineon |
+| Code 執行順序 | **cm33_s → cm33_ns → cm55**（筆記明記，順序不可倒） | Class04 筆記 `@2026-12-13-Class04` |
+
+**啟動順序為什麼重要**：2.1 節已指出 `proj_cm33_ns/main.c` 以 `Cy_SysEnableCM55(MXCM55, CM55_APP_BOOT_ADDR, ...)` 啟動 CM55，且 `CM55_APP_BOOT_ADDR` 必須與 CM55 記憶體配置同步。Class04 把這條鏈完整寫出——cm33_s 先立安全邊界，cm33_ns 在非安全域主控並負責啟動，cm55 最後承載 AI 推論與 USB 裝置主體。USB HID 範例若在 cm55 測試失敗，應先回頭確認這三段順序與 boot address，而不是先懷疑 USB 描述符。
+
+> 與 INDUSTRY-4.0 的對照：INDUSTRY-4.0 用 Node-RED／Modbus 把 PLC 資料推上網頁儀錶板，本 repo 在 MCU 端用 USB HID／UART 把感測結果送回電腦——兩者都是「感測 → 處理 → 輸出」的閉環，只是節點位置不同（工廠閘道 vs. 車用邊緣節點）。
+
 ---
 
 ## 7. 原始碼專案剖析
@@ -335,8 +368,8 @@ flowchart TB
 
 ## 11. 小結
 
-這個 repo 的價值不在「檔案很多」，而在它**完整保留了一條 Edge AI 入門鏈的每一個接縫**：從 Win11 設定、安裝失敗、登錄修復、BSP 與 Blinky，到模型訓練資料量守則、GPIO 腳位衝突，以及把課堂程式封存成可重現的 RAR／MTB 專案。它與 INDUSTRY-4.0 形成互補——後者談 PLC／Node-RED 的工廠側，前者談 MCU／TFLM 的車用邊緣側。
+這個 repo 的價值不在「檔案很多」，而在它**完整保留了一條 Edge AI 入門鏈的每一個接縫**：從 Win11 設定、安裝失敗、登錄修復、BSP 與 Blinky，到模型訓練資料量守則、GPIO 腳位衝突、ADC／DAC／UART，再到 USB HID 裝置列舉與 cm33_s → cm33_ns → cm55 多核心啟動順序，以及把課堂程式封存成可重現的 RAR／MTB 專案。它與 INDUSTRY-4.0 形成互補——後者談 PLC／Node-RED 的工廠側，前者談 MCU／TFLM 的車用邊緣側。
 
 ---
 
-*解析文件更新：2026-12-06。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*
+*解析文件更新：2026-12-13（新增第 6.4 節 USB HID 與多核心啟動順序，資料來源為 Class04 累積筆記 `@2026-12-13-Class04` 段落逐段比對）。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*
