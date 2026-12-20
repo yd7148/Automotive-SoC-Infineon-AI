@@ -126,7 +126,7 @@ Class04-20261213-車載系統系統晶片Infineon AI 通訊程式班
 📚 倉庫總覽：https://github.com/yd7148/Automotive-SoC-Infineon-AI
 🎬 播放清單：https://www.youtube.com/playlist?list=PLQQS_pMMWPng
 🗂️ 講義（Google Drive）：https://drive.google.com/drive/folders/1dpoaYooB9U0INwLrCgST9q8FyuHTuEeo
-本集重點：累積筆記 @2026-12-20-Class05 段落（主題持續補入中，課後詳見資料夾 README）
+本集重點：DEEPCRAFT Studio（Kit-25）、TensorFlow Lite for Microcontroller、累積筆記 @2026-12-20-Class05 段落（持續補入中，詳見資料夾 README）
 ```
 
 ---

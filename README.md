@@ -177,7 +177,7 @@ Automotive-SoC-Infineon-AI/
 | 02 | `Class02-2026-11-29` | 2026-11-22／29 | Edge AI 流程、DEEPCRAFT／TFLM、VS Code、GPIO／SW1 | `day2.md`、`day2/day2.docx`、`Class02-...-Notes.docx` |
 | 03 | `Class03-2026-12-06` | 2026-12-06 | 第三堂課：累積筆記延續、UART 待做、專案封存 | `Class03-2026-12-06.docx`、`day3.md` |
 | 04 | `Class04-2026-12-13` | 2026-12-13 | 第四堂課：USB HID 滑鼠／錄音、多核心啟動順序、WiFi／HTTPS、BLE Find Me | `Class04-2026-12-13.docx` 的 `@2026-12-13-Class04` 段落、`day4.md` |
-| 05 | `Class05-2026-12-20` | 2026-12-20 | 第五堂課：累積筆記延續（章首已記錄，主題課堂進行中） | `Class05-2026-12-20.docx` 的 `@2026-12-20-Class05` 段落 |
+| 05 | `Class05-2026-12-20` | 2026-12-20 | 第五堂課：累積筆記延續、DEEPCRAFT Studio（Kit-25） | `Class05-2026-12-20.docx` 的 `@2026-12-20-Class05` 段落 |
 | C | `code/` | 2026-11-29 ～ 12-06 | Hello World 與 GPIO 練習原始碼 | 六份 `.rar`、`vs_code_02_led/`、`LED_example.txt` |
 
 > 原「2026-健行-infineon-edgeAI」資料夾已於本次整理中拆解：`day1.docx` 與兩份 KIT_PSE84_AI PDF 移入 `Class01/day1/`；`1.7.1` 安裝檔、Win11 設定截圖與議程圖不再保留。完整新舊對照見 [reorg-map.svg](docs/img/reorg-map.svg)。

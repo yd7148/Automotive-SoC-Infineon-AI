@@ -179,7 +179,7 @@ git push origin main
 - **內容提交**：`d92f888e171507f786a9f2160422b7c573f73f0a`，推送輸出 `0971de1..d92f888  main -> main`（fast-forward）。
 - **同步檢驗**：本機／遠端 HEAD 皆為 `d92f888`，工作區 clean；`git ls-tree -r --name-only origin/main` 回傳 **368 檔**（327,293,572 bytes，312.1 MiB），其中 `docs/img/*.svg` 13 張、Mermaid 區塊 25 個、`.md` 24 份；單檔最大 42.62 MB；排除檢查（`.metadata`／`build/`／`~$`／`desktop.ini`）為空；入庫前憑證掃描 0 命中。
 - **Raw 抽驗**：`Class05-2026-12-20/README.md`、`docs/YT-DESCRIPTIONS.md`、`docs/img/class04-wifi-ble-flow.svg` 已由 GitHub Raw 實際抓取（皆 HTTP 200）。
-- **內容查證**：Class05 DOCX 逐段比對（559 → 568 段，只增不減，新增 `@2026-12-20-Class05` 章首與直播 `IHSoea5vZGY`）；Class04 DOCX 下午增補版（559 段，含 Kit-19／20、HTTPS、`server.py`）；`day4.md` 遮蔽教室 WiFi 憑證與範例 EC 私鑰後入庫，DOCX 本體經 XML 掃描不含憑證文字。
+- **內容查證**：Class05 DOCX 逐段比對（559 → 572 段，只增不減，新增 `@2026-12-20-Class05` 章節：直播 `IHSoea5vZGY` 與 DEEPCRAFT Studio Kit-25；內容提交後 09:32 的更新存檔已併入本紀錄提交）；Class04 DOCX 下午增補版（559 段，含 Kit-19／20、HTTPS、`server.py`）；`day4.md` 遮蔽教室 WiFi 憑證與範例 EC 私鑰後入庫，DOCX 本體經 XML 掃描不含憑證文字。
 - **播放清單整合**：`PLQQS_pMMWPng` 12-20 RSS 實測 2 部公開可播（`L5U1AweIKVA`、`-NZW7gCwP8Y`），已同步更新 README、`COURSE-MAP`、`VIDEO-INDEX` 與三張總覽 SVG。
 - **YT 說明欄回填（2026-12-20）**：以留五針帳號執行——自有 3 支（`L5U1AweIKVA`、`zKocrNGLTTI`、`-NZW7gCwP8Y`）說明欄已儲存並以公開頁 `shortDescription` 複驗含 GitHub 區塊；Powen Ko 4 支留言已送出（公開頁暫未顯示，疑待頻道主審核，不重複送出）；Class05 `IHSoea5vZGY` 為 upcoming 無留言框，待直播結束補留言。明細見 [YT-DESCRIPTIONS.md](YT-DESCRIPTIONS.md) 第 3 節。
 - **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `d92f888`（＋本紀錄提交）為準。

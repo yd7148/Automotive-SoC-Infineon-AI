@@ -410,4 +410,4 @@ flowchart TB
 
 ---
 
-*解析文件更新：2026-12-20（新增第 6.5 節 WiFi／BLE／HTTPS，資料來源為 Class04 下午增補段落與 `day4.md`；Class05 目前僅章首，俟課後筆記補齊再擴充本節）。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*
+*解析文件更新：2026-12-20（新增第 6.5 節 WiFi／BLE／HTTPS，資料來源為 Class04 下午增補段落與 `day4.md`；Class05 已開始記錄 DEEPCRAFT Studio Kit-25，俟課後筆記補齊再擴充）。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*
