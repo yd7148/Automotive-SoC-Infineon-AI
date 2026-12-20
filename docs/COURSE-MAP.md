@@ -1,6 +1,6 @@
 # 教材地圖（COURSE MAP）
 
-本檔是 [README.md](../README.md) 的逐檔索引：列出入庫的約 **362 個檔案**（2026-12-13 第五次推送後）、用途、新舊路徑對照、技能矩陣、影片索引與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
+本檔是 [README.md](../README.md) 的逐檔索引：列出入庫的約 **368 個檔案**（2026-12-20 第六次推送後）、用途、新舊路徑對照、技能矩陣、影片索引與建議閱讀順序。體例延續 [`yd7148/INDUSTRY-4.0`](https://github.com/yd7148/INDUSTRY-4.0) 的「逐堂教材清單」。
 
 [![教材重組對照](img/reorg-map.svg)](img/reorg-map.svg)
 
@@ -56,14 +56,23 @@
 
 > Class03 的 DOCX 是**累積快照**：`@2026-11-22-`、`@2026-11-29-Sunday`、`@Class03-2026-12-06` 三段並存，適合用關鍵字切分閱讀。
 
-### 1.3bis `Class04-2026-12-13/`（2 檔／7.93 MB）
+### 1.3bis `Class04-2026-12-13/`（4 檔／約 11.1 MB）
 
 | 檔案 | 大小 | 類型 | 用途 |
 | --- | --- | --- | --- |
-| `README.md` | — | 導覽 | 第四堂導覽（直播 `kY3t5c0mj9I`、USB HID、多核心啟動順序） |
-| `Class04-2026-12-13.docx` | 7.92 MB | 筆記 | 累積筆記超集：經 DOCX XML 逐段比對（529 → 546 段），**只有新增沒有刪除**；`@2026-12-13-Class04` 起新增 Kit-17 USB HID 滑鼠 1（HackMD `r1KFPFzgmx`）、Kit-18 USB HID 錄音（`H1VDuFzgmg`）、官方範例 `mtb-example-psoc-edge-usb-device-audio-recorder`、Code 執行順序 cm33_s → cm33_ns → cm55 |
+| `README.md` | — | 導覽 | 第四堂導覽（直播 `kY3t5c0mj9I`＋存檔 `-NZW7gCwP8Y`、USB HID、WiFi／BLE） |
+| `day4.md` | 1.20 MB | 筆記 Markdown | DOCX Markdown 版（2026-12-20 補入）：`audio.h` 48 kHz／24-bit／2ch、HTTPS Client／Server 步驟、自簽憑證流程、Flask `server.py`、BLE Find Me；**WiFi 憑證與 EC 私鑰已遮蔽**（見該檔首行備註） |
+| `day4-attach1-IMG_9294.jpg` | 1.83 MB | 照片 | KIT_PSE84_AI 板卡實拍（Type-C 供電、LED 亮起） |
+| `Class04-2026-12-13.docx` | 8.07 MB | 筆記 | 累積筆記超集：經 DOCX XML 逐段比對（529 → 559 段，含 12-13 下午增補），**只有新增沒有刪除**；`@2026-12-13-Class04` 起新增 Kit-17 USB HID 滑鼠 1（`r1KFPFzgmx`）、Kit-18 錄音（`H1VDuFzgmg`）、cm33_s → cm33_ns → cm55 順序、Kit-19 WiFi scan（`SJ9RVKox7g`）與 HTTP TEST |
 
-> Class04 **沒有**新增安裝檔或 `21-Backup/` 快照——環境沿用 1.8.0，重點是 USB 裝置範例；Word 鎖定檔 `~$ass04-2026-12-13.docx` 依 `.gitignore` 排除。
+> Class04 **沒有**新增安裝檔或 `21-Backup/` 快照——環境沿用 1.8.0，重點是 USB 裝置、WiFi／HTTPS 與 BLE 範例；Word 鎖定檔 `~$ass04-2026-12-13.docx` 若存在依 `.gitignore` 排除。
+
+### 1.3ter `Class05-2026-12-20/`（2 檔／8.1 MB）
+
+| 檔案 | 大小 | 類型 | 用途 |
+| --- | --- | --- | --- |
+| `README.md` | — | 導覽 | 第五堂導覽（直播 `IHSoea5vZGY`、累積筆記目前進度；先前誤植的 Class04 副本已更正） |
+| `Class05-2026-12-20.docx` | 8.07 MB | 筆記 | 累積筆記超集：逐段比對（559 → 568 段），**只有新增沒有刪除**；`@2026-12-20-Class05` 起目前僅記錄本堂直播、講義 Drive 與課件短網址（課堂進行中，主題待課後補入並另增 `day5.md`） |
 
 ### 1.4 `code/`（303 檔／94.8 MB）
 
@@ -89,8 +98,9 @@
 | `docs/COURSE-MAP.md` | 本頁 |
 | `docs/REPO-ANALYSIS.md` | 技術解析 |
 | `docs/PUSH-RECORD.md` | 推送與驗證紀錄 |
-| `docs/VIDEO-INDEX.md` | 播放清單與 6 支影片的資料夾對應、查證方式 |
-| `docs/img/*.svg`（12 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、ADC／DAC／UART、程式專案、修復流程、影片對應、Class04 USB HID |
+| `docs/VIDEO-INDEX.md` | 播放清單與 8 支影片的資料夾對應、查證方式 |
+| `docs/YT-DESCRIPTIONS.md` | 每集 YouTube 說明欄／留言回填文案與執行狀態 |
+| `docs/img/*.svg`（13 張） | 倉庫結構、時間軸、重組對照、工具鏈、AI 流程、板卡、GPIO、ADC／DAC／UART、程式專案、修復流程、影片對應、Class04 USB HID、Class04 WiFi／BLE |
 
 ---
 
@@ -112,24 +122,27 @@
 
 ## 3. 技能矩陣
 
-| 技能 | Class 01 | Class 02 | Class 03 | Class 04 | `code/` | 對應教材 |
-| --- | :---: | :---: | :---: | :---: | :---: | --- |
-| 車用 MCU／Edge AI 概論 | ● | ● | ● | ● | | 四份筆記、product page 連結 |
-| 板卡硬體認識 | ● | ● | | | | `day1/` 兩份 PDF、`board-block.svg` |
-| Win11 環境前置 | ● | | | | | `day1.md`、健行截圖（已移除，說明保留） |
-| ModusToolbox 1.8.0 安裝 | ● | ● | ● | | | 三份安裝檔（Class04 沿用） |
-| Launcher 故障修復（991533） | ● | | ● | | | Class01 筆記、`21-Backup/` |
-| Eclipse `mtw`／BSP | ● | | | | ● | `01-helloWorld_IDE.rar`、`vs_code_02_led/` |
-| VS Code／Cortex-Debug／clangd | ● | ● | | | ● | `day2.md`、`.vscode/`、`code-workspace` |
-| DEEPCRAFT／AI Hub | ● | ● | ● | ● | | 四份筆記 |
-| TensorFlow Lite Micro | ● | ● | | | | Class01／Class02 筆記 |
-| GPIO／按鈕／LED 實作 | ● | ● | | | ● | `day2.md`、六份 RAR、`vs_code_02_led/` |
-| 資料收集規範（每類 ≥200 筆） | ● | | ● | | | Class01／Class03 筆記 |
-| ADC 類比輸入／SAR | | | ● | | | Class03 筆記、`adc-dac-uart-flow.svg` |
-| DAC 類比輸出 | | | ● | | | Class03 筆記（Ch14） |
-| UART 收發／printf | | ● | ● | | | `day2.md`、Class03 筆記（Ch16）、`day3.md` |
-| USB HID 滑鼠／錄音 | | | ● | ● | | `day3.md` Ch17／18 連結、Class04 筆記、`class04-usb-hid-flow.svg` |
-| 多核心啟動順序 cm33_s→ns→cm55 | ● | ● | ● | ● | ● | `vs_code_02_led/` 三核心專案、Class04 筆記明記順序 |
+| 技能 | Class 01 | Class 02 | Class 03 | Class 04 | Class 05 | `code/` | 對應教材 |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | --- |
+| 車用 MCU／Edge AI 概論 | ● | ● | ● | ● | ● | | 五份筆記、product page 連結 |
+| 板卡硬體認識 | ● | ● | | ● | | | `day1/` 兩份 PDF、`board-block.svg`、`day4-attach1-IMG_9294.jpg` |
+| Win11 環境前置 | ● | | | | | | `day1.md`、健行截圖（已移除，說明保留） |
+| ModusToolbox 1.8.0 安裝 | ● | ● | ● | | | | 三份安裝檔（Class04／05 沿用 1.8.0＋tools_3.9） |
+| Launcher 故障修復（991533） | ● | | ● | | | | Class01 筆記、`21-Backup/` |
+| Eclipse `mtw`／BSP | ● | | | | | ● | `01-helloWorld_IDE.rar`、`vs_code_02_led/` |
+| VS Code／Cortex-Debug／clangd | ● | ● | | | | ● | `day2.md`、`.vscode/`、`code-workspace` |
+| DEEPCRAFT／AI Hub | ● | ● | ● | ● | ● | | 五份筆記 |
+| TensorFlow Lite Micro | ● | ● | | | | | Class01／Class02 筆記 |
+| GPIO／按鈕／LED 實作 | ● | ● | | | | ● | `day2.md`、六份 RAR、`vs_code_02_led/` |
+| 資料收集規範（每類 ≥200 筆） | ● | | ● | | | | Class01／Class03 筆記 |
+| ADC 類比輸入／SAR | | | ● | | | | Class03 筆記、`adc-dac-uart-flow.svg` |
+| DAC 類比輸出 | | | ● | | | | Class03 筆記（Ch14） |
+| UART 收發／printf | | ● | ● | | | | `day2.md`、Class03 筆記（Ch16）、`day3.md` |
+| USB HID 滑鼠／錄音 | | | ● | ● | | | `day3.md` Ch17／18、`day4.md` audio.h、`class04-usb-hid-flow.svg` |
+| 多核心啟動順序 cm33_s→ns→cm55 | ● | ● | ● | ● | ● | ● | `vs_code_02_led/` 三核心專案、Class04 筆記明記順序 |
+| WiFi Scan／HTTPS Client・Server | | | | ● | | | `day4.md` Kit-19、`secure_http_*.h`、`generate_ssl_certs.sh`、`class04-wifi-ble-flow.svg` |
+| BLE Find Me | | | | ● | | | `day4.md` Kit-20、AIROC Connect APP |
+| Python Flask server.py | | | | ● | | | `day4.md`（SQLite／CSV 記錄、網頁查看） |
 
 > ● 已實作／已記錄；Class03 早段仍保留「UART 讀取還沒做」的舊標記，但後段已補上完整收發程式，故列為 ●。
 
@@ -148,7 +161,10 @@ flowchart TB
     G --> I["8. docs/img/adc-dac-uart-flow.svg<br/>類比輸入與序列輸出"]
     I --> J["9. Class04-2026-12-13.docx<br/>@2026-12-13-Class04：USB HID"]
     J --> K["10. docs/img/class04-usb-hid-flow.svg<br/>USB HID 與啟動順序"]
-    K --> H["11. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
+    K --> L["11. Class04/day4.md<br/>WiFi / HTTPS / BLE（憑證已遮蔽）"]
+    L --> M["12. Class05-2026-12-20.docx<br/>@2026-12-20-Class05 章首"]
+    M --> N["13. docs/img/class04-wifi-ble-flow.svg<br/>WiFi/BLE 與 HTTPS 流程"]
+    N --> H["14. docs/PUSH-RECORD.md<br/>版控與驗證紀錄"]
 ```
 
 ---
@@ -162,12 +178,14 @@ flowchart TB
 | Class 01 | `VLFchBEuYNE` | `20261122-infineon-day1` | 直播（筆記記錄） |
 | Class 02 | `7Y949APfjII` | `20261129-infineon-day2` | 直播（筆記記錄） |
 | Class 03 | `kXXhhUJFgtk` | `202611206-infineon-day3` | 直播（筆記記錄） |
-| Class 03 | `L5U1AweIKVA` | `Class03-20261206-...班1` | ✅ 播放清單唯一可播放 |
+| Class 03 | `L5U1AweIKVA` | `Class03-20261206-...班1` | ✅ 播放清單 RSS 可播放 |
 | Class 03 | `zKocrNGLTTI` | `Class03-20261206-...班` | 同日存檔 |
 | Class 04 | `kY3t5c0mj9I` | `202611213-infineon-day4` | 直播（筆記＋oEmbed 驗證） |
+| Class 04 | `-NZW7gCwP8Y` | `Class04-20261213-...班` | ✅ 播放清單 RSS 可播放（留五針存檔） |
+| Class 05 | `IHSoea5vZGY` | `202611220-infineon-day5` | 直播（筆記＋oEmbed／watch 頁驗證） |
 | `code/` | `7Y949APfjII`、`L5U1AweIKVA` | GPIO／按鈕講解 | 程式對照 |
 
-> 播放清單顯示「3 部影片・已隱藏 2 部無法播放的影片」；本表保留所有可查證 ID，以 oEmbed 驗證標題與作者。
+> 2026-12-20 以播放清單 RSS 實測：公開可播 2 部（Class03 班1、Class04 班）；頁面另有無法播放影片隱藏。本表保留所有可查證 ID，以 oEmbed／watch 頁驗證標題與作者；每集 YT 說明欄／留言回填狀態見 [YT-DESCRIPTIONS.md](YT-DESCRIPTIONS.md)。
 
 ---
 
@@ -184,4 +202,4 @@ flowchart TB
 
 ---
 
-*最後更新：2026-12-13（新增 Class04 USB HID 筆記、`day3.md` Markdown 版；逐檔清單擴充至約 362 檔）*
+*最後更新：2026-12-20（新增 Class05、擴充 Class04 至 4 檔含 `day4.md` 遮蔽版；逐檔清單擴充至約 368 檔）*

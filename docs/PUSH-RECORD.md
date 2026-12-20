@@ -83,6 +83,16 @@ gh auth setup-git
 | 推送後合計 | **362 檔／315,460,585 bytes（300.8 MiB）**（358＋4 新增），`docs/img/` 共 12 張 SVG，9 份文件 Mermaid 共 22 區塊；單檔最大仍為 40.64 MB 安裝檔 |
 | 排除 | `Class04-2026-12-13/~$ass04-2026-12-13.docx`（Word 鎖定檔，編輯中），依既有 `~$*` 規則排除 |
 
+### 3.4 第六次推送：Class05 與 Class04 補齊（2026-12-20）
+
+| 變更 | 內容 |
+| --- | --- |
+| 新增 | `Class05-2026-12-20/Class05-2026-12-20.docx`（8.07 MB，Class04 DOCX 超集：559 → 568 段）、`Class05-2026-12-20/README.md`、`Class04-2026-12-13/day4.md`（Markdown 版，**WiFi SSID／密碼與 EC 私鑰已遮蔽**）、`Class04-2026-12-13/day4-attach1-IMG_9294.jpg`（板卡實拍）、`docs/img/class04-wifi-ble-flow.svg`（第 13 張）、`docs/YT-DESCRIPTIONS.md`（每集 YT 說明欄／留言文案與狀態） |
+| 修改 | `Class04-2026-12-13.docx`（12-13 下午增補版，559 段：Kit-19／20、HTTPS、`server.py`）、Class04／05 兩份 README、根 `README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`（新增 6.5 節）、`docs/VIDEO-INDEX.md`（RSS 複驗：新增 Class04 存檔 `-NZW7gCwP8Y`、Class05 直播 `IHSoea5vZGY`）、`course-timeline.svg`、`repo-structure.svg`、`video-map.svg` |
+| 播放清單整合 | `PLQQS_pMMWPng` 12-20 RSS 實測：2 部公開可播（`L5U1AweIKVA`、`-NZW7gCwP8Y`） |
+| 排除／遮蔽 | `~$ass05-2026-12-20.docx` Word 鎖定檔排除；`day4.md` 憑證遮蔽（DOCX 本體經掃描不含憑證文字，內嵌截圖仍為原始畫面，見 Class04 README 安全註記） |
+| YT 回填 | 說明欄文案已備於 `docs/YT-DESCRIPTIONS.md`；實際貼上（自有 3 支改說明欄、Powen 5 支留言回覆）待留五針帳號登入後執行，狀態回填該檔第 3 節 |
+
 ---
 
 ## 4. 上傳步驟

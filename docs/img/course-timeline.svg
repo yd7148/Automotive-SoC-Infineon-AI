@@ -1,59 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="440" viewBox="0 0 1420 440" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="440" viewBox="0 0 1680 440" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
     <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
   </defs>
-  <rect width="1420" height="440" fill="url(#bg)"/>
+  <rect width="1680" height="440" fill="url(#bg)"/>
   <text x="40" y="48" fill="#0f172a" font-size="24" font-weight="bold">課程時間軸｜車用 SoC × Infineon Edge AI</text>
-  <text x="40" y="76" fill="#475569" font-size="14">2026-11-21 ～ 12-13 · 四堂課 + 原始碼封存 · 從環境前置到 GPIO、UART 與 USB HID</text>
+  <text x="40" y="76" fill="#475569" font-size="14">2026-11-21 ～ 12-20 · 五堂課 + 原始碼封存 · 從環境前置到 GPIO、UART、USB HID 與 WiFi／BLE</text>
 
-  <line x1="60" y1="230" x2="1360" y2="230" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="60" y1="230" x2="1620" y2="230" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
 
   <g>
     <circle cx="150" cy="230" r="12" fill="#2563eb" stroke="#fff" stroke-width="3"/>
-    <rect x="50" y="112" width="200" height="90" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
-    <text x="66" y="138" fill="#1e40af" font-size="15" font-weight="bold">健行 Day1（舊）</text>
-    <text x="66" y="162" fill="#334155" font-size="13">板卡 · Win11 前置</text>
-    <text x="66" y="184" fill="#334155" font-size="13">MTB 1.7.1 → 已移除</text>
+    <rect x="55" y="112" width="190" height="90" rx="10" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="70" y="138" fill="#1e40af" font-size="15" font-weight="bold">健行 Day1（舊）</text>
+    <text x="70" y="162" fill="#334155" font-size="13">板卡 · Win11 前置</text>
+    <text x="70" y="184" fill="#334155" font-size="13">MTB 1.7.1 → 已移除</text>
     <text x="150" y="268" fill="#1e40af" font-size="14" font-weight="bold" text-anchor="middle">11 月上旬</text>
   </g>
 
   <g>
-    <circle cx="430" cy="230" r="12" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
-    <rect x="325" y="272" width="210" height="92" rx="10" fill="#fff" stroke="#c4b5fd" stroke-width="2"/>
-    <text x="341" y="298" fill="#5b21b6" font-size="15" font-weight="bold">Class 01</text>
-    <text x="341" y="322" fill="#334155" font-size="13">MTB 1.8.0 安裝</text>
-    <text x="341" y="344" fill="#334155" font-size="13">991533 修復 · Blinky</text>
-    <text x="430" y="258" fill="#5b21b6" font-size="14" font-weight="bold" text-anchor="middle">11-21／22</text>
+    <circle cx="420" cy="230" r="12" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+    <rect x="325" y="272" width="190" height="92" rx="10" fill="#fff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="340" y="298" fill="#5b21b6" font-size="15" font-weight="bold">Class 01</text>
+    <text x="340" y="322" fill="#334155" font-size="13">MTB 1.8.0 安裝</text>
+    <text x="340" y="344" fill="#334155" font-size="13">991533 修復 · Blinky</text>
+    <text x="420" y="258" fill="#5b21b6" font-size="14" font-weight="bold" text-anchor="middle">11-21／22</text>
   </g>
 
   <g>
-    <circle cx="710" cy="230" r="12" fill="#0891b2" stroke="#fff" stroke-width="3"/>
-    <rect x="605" y="112" width="210" height="92" rx="10" fill="#fff" stroke="#67e8f9" stroke-width="2"/>
-    <text x="621" y="138" fill="#0e7490" font-size="15" font-weight="bold">Class 02</text>
-    <text x="621" y="162" fill="#334155" font-size="13">DEEPCRAFT / TFLM</text>
-    <text x="621" y="184" fill="#334155" font-size="13">VS Code · GPIO / SW1</text>
-    <text x="710" y="268" fill="#0e7490" font-size="14" font-weight="bold" text-anchor="middle">11-22／29</text>
+    <circle cx="690" cy="230" r="12" fill="#0891b2" stroke="#fff" stroke-width="3"/>
+    <rect x="595" y="112" width="190" height="92" rx="10" fill="#fff" stroke="#67e8f9" stroke-width="2"/>
+    <text x="610" y="138" fill="#0e7490" font-size="15" font-weight="bold">Class 02</text>
+    <text x="610" y="162" fill="#334155" font-size="13">DEEPCRAFT / TFLM</text>
+    <text x="610" y="184" fill="#334155" font-size="13">VS Code · GPIO / SW1</text>
+    <text x="690" y="268" fill="#0e7490" font-size="14" font-weight="bold" text-anchor="middle">11-22／29</text>
   </g>
 
   <g>
-    <circle cx="990" cy="230" r="12" fill="#059669" stroke="#fff" stroke-width="3"/>
-    <rect x="885" y="272" width="210" height="92" rx="10" fill="#fff" stroke="#6ee7b7" stroke-width="2"/>
-    <text x="901" y="298" fill="#047857" font-size="15" font-weight="bold">Class 03</text>
-    <text x="901" y="322" fill="#334155" font-size="13">ADC／DAC／UART</text>
-    <text x="901" y="344" fill="#334155" font-size="13">直播 kXXhhUJFgtk</text>
-    <text x="990" y="258" fill="#047857" font-size="14" font-weight="bold" text-anchor="middle">12-06</text>
+    <circle cx="960" cy="230" r="12" fill="#059669" stroke="#fff" stroke-width="3"/>
+    <rect x="865" y="272" width="190" height="92" rx="10" fill="#fff" stroke="#6ee7b7" stroke-width="2"/>
+    <text x="880" y="298" fill="#047857" font-size="15" font-weight="bold">Class 03</text>
+    <text x="880" y="322" fill="#334155" font-size="13">ADC／DAC／UART</text>
+    <text x="880" y="344" fill="#334155" font-size="13">直播 kXXhhUJFgtk</text>
+    <text x="960" y="258" fill="#047857" font-size="14" font-weight="bold" text-anchor="middle">12-06</text>
   </g>
 
   <g>
-    <circle cx="1270" cy="230" r="12" fill="#db2777" stroke="#fff" stroke-width="3"/>
-    <rect x="1165" y="112" width="210" height="92" rx="10" fill="#fff" stroke="#f9a8d4" stroke-width="2"/>
-    <text x="1181" y="138" fill="#9d174d" font-size="15" font-weight="bold">Class 04</text>
-    <text x="1181" y="162" fill="#334155" font-size="13">USB HID 滑鼠／錄音</text>
-    <text x="1181" y="184" fill="#334155" font-size="13">直播 kY3t5c0mj9I</text>
-    <text x="1270" y="268" fill="#9d174d" font-size="14" font-weight="bold" text-anchor="middle">12-13</text>
+    <circle cx="1230" cy="230" r="12" fill="#db2777" stroke="#fff" stroke-width="3"/>
+    <rect x="1135" y="112" width="190" height="92" rx="10" fill="#fff" stroke="#f9a8d4" stroke-width="2"/>
+    <text x="1150" y="138" fill="#9d174d" font-size="15" font-weight="bold">Class 04</text>
+    <text x="1150" y="162" fill="#334155" font-size="13">USB HID · WiFi · BLE</text>
+    <text x="1150" y="184" fill="#334155" font-size="13">直播 kY3t5c0mj9I</text>
+    <text x="1230" y="268" fill="#9d174d" font-size="14" font-weight="bold" text-anchor="middle">12-13</text>
   </g>
 
-  <rect x="370" y="392" width="680" height="32" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
-  <text x="710" y="414" fill="#92400e" font-size="13" font-weight="bold" text-anchor="middle">code/：六份 RAR 專案 + vs_code_02_led（11-29 ～ 12-06 持續封存）</text>
+  <g>
+    <circle cx="1500" cy="230" r="12" fill="#ea580c" stroke="#fff" stroke-width="3"/>
+    <rect x="1405" y="272" width="190" height="92" rx="10" fill="#fff" stroke="#fdba74" stroke-width="2"/>
+    <text x="1420" y="298" fill="#9a3412" font-size="15" font-weight="bold">Class 05</text>
+    <text x="1420" y="322" fill="#334155" font-size="13">累積筆記延續中</text>
+    <text x="1420" y="344" fill="#334155" font-size="13">直播 IHSoea5vZGY</text>
+    <text x="1500" y="258" fill="#9a3412" font-size="14" font-weight="bold" text-anchor="middle">12-20</text>
+  </g>
+
+  <rect x="500" y="392" width="680" height="32" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="840" y="414" fill="#92400e" font-size="13" font-weight="bold" text-anchor="middle">code/：六份 RAR 專案 + vs_code_02_led（11-29 ～ 12-06 持續封存）</text>
 </svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="600" viewBox="0 0 1180 600" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+  </defs>
+  <rect width="1180" height="600" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1180" height="60" fill="url(#h)"/>
+  <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">Class04 下午｜WiFi Scan / HTTPS Client・Server / BLE Find Me</text>
+  <text x="1148" y="38" fill="#bfdbfe" font-size="13" text-anchor="end">Kit-19 / Kit-20 · day4.md</text>
+
+  <rect x="40" y="88" width="340" height="150" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="60" y="116" fill="#1e40af" font-size="15" font-weight="bold">WiFi Scan（Kit-19）</text>
+  <text x="60" y="144" fill="#334155" font-size="13">HackMD @PowenKo/SJ9RVKox7g</text>
+  <text x="60" y="168" fill="#334155" font-size="13">掃描 AP 清單 → 選定 SSID</text>
+  <text x="60" y="192" fill="#64748b" font-size="12">憑證僅寫在板端程式碼，不公開</text>
+  <text x="60" y="216" fill="#92400e" font-size="12" font-weight="bold">入庫版 day4.md 已遮蔽 SSID／密碼</text>
+
+  <rect x="40" y="258" width="340" height="150" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="60" y="286" fill="#047857" font-size="15" font-weight="bold">HTTP TEST 與 server.py</text>
+  <text x="60" y="314" fill="#334155" font-size="13">https://httpbin.org 驗證連通</text>
+  <text x="60" y="338" fill="#334155" font-size="13">python -m pip install -r requirements.txt</text>
+  <text x="60" y="362" fill="#334155" font-size="13">python server.py（Flask）</text>
+  <text x="60" y="386" fill="#64748b" font-size="12">client 訊息 → SQLite / CSV → 網頁查看</text>
+
+  <rect x="40" y="428" width="340" height="140" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+  <text x="60" y="456" fill="#9d174d" font-size="15" font-weight="bold">BLE Find Me（Kit-20）</text>
+  <text x="60" y="484" fill="#334155" font-size="13">HackMD @PowenKo/HyH3Hpsx7l</text>
+  <text x="60" y="508" fill="#334155" font-size="13">裝置名 "Find Me Target" 可改名</text>
+  <text x="60" y="532" fill="#64748b" font-size="12">AIROC Connect APP（Android / iOS）搜尋</text>
+
+  <path d="M380 163 L450 163" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M380 333 L450 333" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M380 498 L450 498" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="460" y="88" width="330" height="320" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="480" y="116" fill="#5b21b6" font-size="15" font-weight="bold">Wi-Fi HTTPS Client / Server</text>
+  <text x="480" y="144" fill="#334155" font-size="13">PSOC_Edge_Wi-Fi_HTTPS_Client</text>
+  <text x="480" y="168" fill="#334155" font-size="13">proj_cm33_ns/source/</text>
+  <text x="480" y="192" fill="#334155" font-size="13">secure_http_client.h</text>
+  <text x="480" y="216" fill="#334155" font-size="13">WIFI_SSID / WIFI_PASSWORD</text>
+  <text x="480" y="240" fill="#334155" font-size="13">WIFI_SECURITY_TYPE</text>
+  <text x="480" y="264" fill="#64748b" font-size="12">cy_wcm_security_t（cy_wcm.h）</text>
+  <line x1="480" y1="282" x2="770" y2="282" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="480" y="306" fill="#5b21b6" font-size="13" font-weight="bold">自簽 SSL 憑證流程</text>
+  <text x="480" y="330" fill="#334155" font-size="13">modus-shell → Cygwin.bat</text>
+  <text x="480" y="354" fill="#334155" font-size="13">cd PSOC_Edge_Wi-Fi_HTTPS_Server/script</text>
+  <text x="480" y="378" fill="#334155" font-size="13">./generate_ssl_certs.sh</text>
+  <text x="480" y="402" fill="#64748b" font-size="12">secure_keys.h：SERVER_CERT / PRIVATE_KEY / ROOTCA</text>
+
+  <path d="M790 248 L860 248" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="870" y="88" width="270" height="320" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="890" y="116" fill="#92400e" font-size="15" font-weight="bold">連通驗證</text>
+  <text x="890" y="144" fill="#334155" font-size="13">Client → powenko.com/app/48_app</text>
+  <text x="890" y="168" fill="#334155" font-size="13">取得 HTML 內容顯示成功畫面</text>
+  <line x1="890" y1="188" x2="1120" y2="188" stroke="#fde68a" stroke-width="2"/>
+  <text x="890" y="214" fill="#92400e" font-size="15" font-weight="bold">HTTPS Server</text>
+  <text x="890" y="242" fill="#334155" font-size="13">secure_http_server.h</text>
+  <text x="890" y="266" fill="#334155" font-size="13">板端直接提供 HTTPS 服務</text>
+  <text x="890" y="290" fill="#64748b" font-size="12">mysecurehttpserver.local</text>
+  <line x1="890" y1="310" x2="1120" y2="310" stroke="#fde68a" stroke-width="2"/>
+  <text x="890" y="336" fill="#92400e" font-size="15" font-weight="bold">本機閉環</text>
+  <text x="890" y="364" fill="#334155" font-size="13">板子 → Flask server.py</text>
+  <text x="890" y="388" fill="#334155" font-size="13">記錄可由網頁回看</text>
+
+  <rect x="460" y="428" width="680" height="140" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="480" y="456" fill="#3730a3" font-size="14" font-weight="bold">通訊介面演進（Class03 → Class04）</text>
+  <text x="480" y="482" fill="#334155" font-size="13">UART（序列） → USB Device / HID（標準裝置列舉） → WiFi / HTTPS（IP 網路） → BLE（近距離搜尋）</text>
+  <text x="480" y="508" fill="#334155" font-size="13">安全提醒：WiFi 憑證寫入板端標頭即可，公開筆記須遮蔽；HTTPS 範例一律用自簽憑證重新產生，不共用私鑰。</text>
+  <text x="480" y="534" fill="#64748b" font-size="12">HackMD：Kit-19 SJ9RVKox7g / H1eO-coeQg · Kit-20 HyH3Hpsx7l</text>
+</svg>

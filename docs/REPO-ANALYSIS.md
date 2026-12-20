@@ -13,7 +13,7 @@
 | 維度 | 本 repo | 參考 repo（INDUSTRY-4.0） |
 | --- | --- | --- |
 | 領域 | 車用 SoC／Edge AI／MCU | 工業 4.0／PLC／機電整合／物聯網 |
-| 時間跨度 | 2026-11-21 ～ 12-13（四堂課＋`code/`） | 2026-08-25 ～ 11-26（30 堂） |
+| 時間跨度 | 2026-11-21 ～ 12-20（五堂課＋`code/`） | 2026-08-25 ～ 11-26（30 堂） |
 | 載體 | KIT_PSE84_AI（PSE846GPS2DBZC4A） | FX5U／DVP-PLC、Node-RED、YOLO、MySQL |
 | 工具鏈 | ModusToolbox、Eclipse `mtw`、VS Code、DEEPCRAFT、TFLM | GX Works3、ISPSoft、Node-RED、Mosquitto、MySQL |
 | 檔案型態 | DOCX 筆記、PDF 手冊、Markdown、RAR 專案、C 原始碼、EXE 安裝檔 | GX3、PDF、DOC、JSON 流程、Python |
@@ -267,6 +267,44 @@ sequenceDiagram
 
 > 與 INDUSTRY-4.0 的對照：INDUSTRY-4.0 用 Node-RED／Modbus 把 PLC 資料推上網頁儀錶板，本 repo 在 MCU 端用 USB HID／UART 把感測結果送回電腦——兩者都是「感測 → 處理 → 輸出」的閉環，只是節點位置不同（工廠閘道 vs. 車用邊緣節點）。
 
+### 6.5 WiFi／BLE／HTTPS（Class04 後半）
+
+Class04 下午（12-13 15:58 存檔的 DOCX 與 12-20 補入的 `day4.md`）把通訊從 USB 推向 IP 網際網路與藍牙：
+
+[![WiFi／BLE／HTTPS 流程](img/class04-wifi-ble-flow.svg)](img/class04-wifi-ble-flow.svg)
+
+```mermaid
+flowchart LR
+    subgraph W["Kit-19 WiFi"]
+        W1["WiFi Scan<br/>SJ9RVKox7g"] --> W2["HTTPS Client<br/>H1eO-coeQg<br/>secure_http_client.h"]
+        W2 --> W3["連 powenko.com/app/48_app<br/>取得 HTML"]
+        W4["HTTPS Server<br/>secure_http_server.h"] --> W5["板端直接供 HTTPS<br/>mysecurehttpserver.local"]
+        W2 -.共用憑證流程.-> C1["modus-shell / Cygwin.bat<br/>./generate_ssl_certs.sh"]
+        W4 -.-> C1
+        C1 --> C2["secure_keys.h<br/>SERVER_CERT / PRIVATE_KEY / ROOTCA"]
+        C2 -.貼上憑證.-> W4
+    end
+    subgraph H["HTTP TEST 閉環"]
+        H1["httpbin.org<br/>驗證外網連通"] --> H2["Flask server.py<br/>pip install -r requirements.txt"]
+        H2 --> H3["SQLite / CSV 記錄<br/>網頁查看紀錄"]
+    end
+    subgraph B["Kit-20 BLE"]
+        B1["BLE Find Me<br/>HyH3Hpsx7l<br/>裝置名 Find Me Target"] --> B2["AIROC Connect APP<br/>Android / iOS 搜尋定位"]
+    end
+```
+
+**關鍵設定點**（摘自 `day4.md`）：
+
+| 主題 | 檔案／指令 | 重點 |
+| --- | --- | --- |
+| WiFi 連線 | `secure_http_client.h`／`secure_http_server.h` | 改 `WIFI_SSID`／`WIFI_PASSWORD`／`WIFI_SECURITY_TYPE`；安全類型定義見 `cy_wcm.h` 的 `cy_wcm_security_t` |
+| HTTPS 憑證 | modus-shell 的 `Cygwin.bat` → `PSOC_Edge_Wi-Fi_HTTPS_Server/script` → `./generate_ssl_certs.sh` | 自簽 SSL；產生後把 `mysecurehttpserver.local.crt`／`.key` 與 `root_ca.crt` 貼入 `secure_keys.h` 三個巨集 |
+| 本機伺服器 | `server.py`（Python + Flask） | client 訊息記錄至 SQLite 或 CSV，網頁可查看；DOCX 另記 `LOG_API_KEY="0000"` 佔位與 `python server.py` 啟動 |
+| BLE Find Me | Kit-20 設定 | 裝置名預設 `Find Me Target`（可改名），Local Bluetooth Address 可改；以 AIROC Connect APP 搜尋 |
+| 音訊設定（承接 6.4） | `proj_cm33_ns/include/audio.h` | `AUDIO_IN_NUM_CHANNELS=2U`、24-bit PCM、`AUDIO_IN_SAMPLE_FREQ=AUDIO_SAMPLING_RATE_48KHZ` |
+
+> 安全註記：`day4.md` 入庫版已遮蔽教室 WiFi 憑證並移除範例 EC 私鑰（請自行以 `generate_ssl_certs.sh` 重新產生），DOCX 內嵌截圖則仍為原始畫面——公開散佈教材時，WiFi 密碼與私鑰務必只留板端標頭、不進公開筆記。此原則與 INDUSTRY-4.0 排除清單中「不入庫本機憑證／快取」的政策一致。
+
 ---
 
 ## 7. 原始碼專案剖析
@@ -368,8 +406,8 @@ flowchart TB
 
 ## 11. 小結
 
-這個 repo 的價值不在「檔案很多」，而在它**完整保留了一條 Edge AI 入門鏈的每一個接縫**：從 Win11 設定、安裝失敗、登錄修復、BSP 與 Blinky，到模型訓練資料量守則、GPIO 腳位衝突、ADC／DAC／UART，再到 USB HID 裝置列舉與 cm33_s → cm33_ns → cm55 多核心啟動順序，以及把課堂程式封存成可重現的 RAR／MTB 專案。它與 INDUSTRY-4.0 形成互補——後者談 PLC／Node-RED 的工廠側，前者談 MCU／TFLM 的車用邊緣側。
+這個 repo 的價值不在「檔案很多」，而在它**完整保留了一條 Edge AI 入門鏈的每一個接縫**：從 Win11 設定、安裝失敗、登錄修復、BSP 與 Blinky，到模型訓練資料量守則、GPIO 腳位衝突、ADC／DAC／UART，再到 USB HID 裝置列舉、cm33_s → cm33_ns → cm55 多核心啟動順序、WiFi／HTTPS 與 BLE Find Me，以及把課堂程式封存成可重現的 RAR／MTB 專案。它與 INDUSTRY-4.0 形成互補——後者談 PLC／Node-RED 的工廠側，前者談 MCU／TFLM 的車用邊緣側。
 
 ---
 
-*解析文件更新：2026-12-13（新增第 6.4 節 USB HID 與多核心啟動順序，資料來源為 Class04 累積筆記 `@2026-12-13-Class04` 段落逐段比對）。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*
+*解析文件更新：2026-12-20（新增第 6.5 節 WiFi／BLE／HTTPS，資料來源為 Class04 下午增補段落與 `day4.md`；Class05 目前僅章首，俟課後筆記補齊再擴充本節）。資料來源：repo 內 DOCX／PDF／Markdown 筆記、`code/` 原始碼、Infineon KIT_PSE84_AI BSP 官方文件，以及 [INDUSTRY-4.0](https://github.com/yd7148/INDUSTRY-4.0) 的組織體例。*

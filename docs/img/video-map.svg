@@ -6,18 +6,18 @@
   <rect width="1180" height="520" fill="#f8fafc"/>
   <rect x="0" y="0" width="1180" height="60" fill="url(#h)"/>
   <text x="32" y="38" fill="#fff" font-size="21" font-weight="bold">上課影片與資料夾對應｜播放清單 PLQQS_pMMWPng</text>
-  <text x="1148" y="38" fill="#fecaca" font-size="13" text-anchor="end">2026-12-13 查證（含 Class04）</text>
+  <text x="1148" y="38" fill="#fecaca" font-size="13" text-anchor="end">2026-12-20 查證（含 Class05）</text>
 
   <rect x="40" y="100" width="250" height="300" rx="12" fill="#fff" stroke="#ef4444" stroke-width="2"/>
   <rect x="40" y="100" width="250" height="38" rx="12" fill="#fee2e2"/>
   <text x="60" y="126" fill="#991b1b" font-size="15" font-weight="bold">YouTube 播放清單</text>
-  <text x="60" y="164" fill="#334155" font-size="13">3 部影片</text>
-  <text x="60" y="190" fill="#334155" font-size="13">1 部可播放</text>
-  <text x="60" y="216" fill="#334155" font-size="13">2 部無法播放（已隱藏）</text>
+  <text x="60" y="164" fill="#334155" font-size="13">播放清單 RSS 實測 2 部</text>
+  <text x="60" y="190" fill="#334155" font-size="13">（2026-12-20）</text>
+  <text x="60" y="216" fill="#334155" font-size="13">頁面另有無法播放影片隱藏</text>
   <line x1="60" y1="240" x2="270" y2="240" stroke="#fecaca" stroke-width="2"/>
-  <text x="60" y="268" fill="#991b1b" font-size="13" font-weight="bold">可播放</text>
-  <text x="60" y="294" fill="#334155" font-size="12">L5U1AweIKVA</text>
-  <text x="60" y="318" fill="#334155" font-size="12">Class03-...班1</text>
+  <text x="60" y="268" fill="#991b1b" font-size="13" font-weight="bold">可播放（RSS）</text>
+  <text x="60" y="294" fill="#334155" font-size="12">L5U1AweIKVA（Class03 班1）</text>
+  <text x="60" y="318" fill="#334155" font-size="12">-NZW7gCwP8Y（Class04 班）</text>
   <text x="60" y="356" fill="#64748b" font-size="12">建立者：留五針</text>
   <text x="60" y="380" fill="#64748b" font-size="12">頻道：UC7CKywb7AzLl4lfgNjQNSsA</text>
 
@@ -30,13 +30,15 @@
   <text x="400" y="180" fill="#334155" font-size="13">7Y949APfjII　day2　11-29</text>
   <text x="400" y="204" fill="#334155" font-size="13">kXXhhUJFgtk　day3　12-06</text>
   <text x="400" y="228" fill="#334155" font-size="13">kY3t5c0mj9I　day4　12-13</text>
+  <text x="400" y="252" fill="#334155" font-size="13">IHSoea5vZGY　day5　12-20</text>
 
   <rect x="380" y="250" width="340" height="150" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
   <text x="400" y="278" fill="#047857" font-size="15" font-weight="bold">留五針課堂存檔（Class03）</text>
   <text x="400" y="306" fill="#334155" font-size="13">L5U1AweIKVA　班1　可播放</text>
   <text x="400" y="330" fill="#334155" font-size="13">zKocrNGLTTI　班　同日另一段</text>
-  <text x="400" y="366" fill="#64748b" font-size="12">標題含 20261206，與 Class03 同日</text>
-  <text x="400" y="388" fill="#64748b" font-size="12">已寫入 Class03 README</text>
+  <text x="400" y="354" fill="#334155" font-size="13">-NZW7gCwP8Y　Class04 班　可播放</text>
+  <text x="400" y="378" fill="#64748b" font-size="12">標題含 20261206／20261213，與各堂同日</text>
+  <text x="400" y="400" fill="#64748b" font-size="12">已寫入各堂 README</text>
 
   <path d="M720 180 L800 180" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
   <path d="M720 320 L800 320" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
@@ -48,7 +50,8 @@
   <text x="830" y="194" fill="#334155" font-size="13">Class02-2026-11-29/README.md</text>
   <text x="830" y="224" fill="#334155" font-size="13">Class03-2026-12-06/README.md</text>
   <text x="830" y="246" fill="#334155" font-size="13">Class04-2026-12-13/README.md</text>
-  <text x="830" y="268" fill="#334155" font-size="13">code/README.md</text>
+  <text x="830" y="268" fill="#334155" font-size="13">Class05-2026-12-20/README.md</text>
+  <text x="830" y="290" fill="#334155" font-size="13">code/README.md</text>
   <line x1="830" y1="284" x2="1120" y2="284" stroke="#c7d2fe" stroke-width="2"/>
   <text x="830" y="306" fill="#3730a3" font-size="13" font-weight="bold">docs/VIDEO-INDEX.md</text>
   <text x="830" y="332" fill="#475569" font-size="12">影片 ID・標題・日期・狀態總表</text>
