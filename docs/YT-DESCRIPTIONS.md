@@ -135,16 +135,23 @@ Class04-20261213-車載系統系統晶片Infineon AI 通訊程式班
 
 | # | 影片 ID | 堂次／頻道 | 方式 | 狀態 | 驗證方式 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `VLFchBEuYNE` | Class01 day1／Powen Ko | 留言回覆 | 待執行 | 貼上後頁面留言可見或「等待審核」提示 |
-| 2 | `7Y949APfjII` | Class02 day2／Powen Ko | 留言回覆 | 待執行 | 同上 |
-| 3 | `kXXhhUJFgtk` | Class03 day3／Powen Ko | 留言回覆 | 待執行 | 同上 |
-| 4 | `L5U1AweIKVA` | Class03 班1／留五針 | 說明欄 | 待執行 | Studio 存檔＋公開頁／RSS 描述複驗 |
-| 5 | `zKocrNGLTTI` | Class03 班／留五針 | 說明欄 | 待執行 | 同上 |
-| 6 | `kY3t5c0mj9I` | Class04 day4／Powen Ko | 留言回覆 | 待執行 | 貼上後頁面留言可見或「等待審核」提示 |
-| 7 | `-NZW7gCwP8Y` | Class04 班／留五針 | 說明欄 | 待執行 | Studio 存檔＋公開頁／RSS 描述複驗 |
-| 8 | `IHSoea5vZGY` | Class05 day5／Powen Ko | 留言回覆 | 待執行 | 同上（直播回放留言區） |
+| 1 | `VLFchBEuYNE` | Class01 day1／Powen Ko | 留言回覆 | ✅ 已送出（2026-12-20；送出時頁面即時渲染含連結，重新載入後公開頁暫未顯示，疑待頻道主審核） | 送出當下編輯器清空＋頁面含本集連結；重載複驗 0 則留言（見 3.1） |
+| 2 | `7Y949APfjII` | Class02 day2／Powen Ko | 留言回覆 | ✅ 已送出（同上） | 同上 |
+| 3 | `kXXhhUJFgtk` | Class03 day3／Powen Ko | 留言回覆 | ✅ 已送出（同第 1 列） | 同第 1 列 |
+| 4 | `L5U1AweIKVA` | Class03 班1／留五針 | 說明欄 | ✅ 已儲存並公開驗證 | Studio「已儲存」＋watch 頁 `shortDescription` 含 GitHub 區塊 |
+| 5 | `zKocrNGLTTI` | Class03 班／留五針 | 說明欄 | ✅ 已儲存並公開驗證 | 同上 |
+| 6 | `kY3t5c0mj9I` | Class04 day4／Powen Ko | 留言回覆 | ✅ 已送出（同第 1 列，公開頁暫未顯示） | 同第 1 列 |
+| 7 | `-NZW7gCwP8Y` | Class04 班／留五針 | 說明欄 | ✅ 已儲存並公開驗證 | 同第 4 列 |
+| 8 | `IHSoea5vZGY` | Class05 day5／Powen Ko | 留言回覆 | ⏳ 待直播結束（頁面為「正在等待開始直播」，尚無留言框） | 直播轉存檔後依 2.8 文案補留言 |
 
 > 前置條件：以留五針頻道所屬 Google 帳號登入 YouTube Studio。非自有頻道（Powen Ko 直播）說明欄無編輯權限，一律以留言回覆執行；留言含連結有可能被平台保留待頻道主審核，此屬平台機制，狀態欄如實記載。
+
+### 3.1 驗證紀錄（2026-12-20 實測）
+
+- **自有 3 支說明欄**：Studio 編輯器填入後按下「儲存」，介面回報「已儲存」且儲存鈕恢復 disabled；隨後以公開 watch 頁解析 `shortDescription` 複驗，3 支皆已含 GitHub 本集資料夾、總覽、播放清單與 Drive 連結（`L5U1AweIKVA`、`zKocrNGLTTI`、`-NZW7gCwP8Y`）。
+- **Powen Ko 4 支留言**：送出時編輯器清空、頁面即時渲染出含完整連結的留言（作者：留五針）；惟重新載入後公開頁留言區顯示「0 則留言」、無留言串——與 YouTube 對含連結留言的保留審核機制一致。**不重複送出**（避免重複留言）；待頻道主（Powen Ko）核准後公開頁即可見，或請老師於 Studio 留言管理核准。
+- **Class05 `IHSoea5vZGY`**：頁面狀態為 upcoming（「正在等待 Powen Ko 開始直播」），無留言框，無法留言；待直播結束轉回放後，依 2.8 文案在本頁補上留言。
+- 每集文案長度 386–433 字，遠低於說明欄 5,000 字與留言上限，無截斷問題。
 
 ---
 

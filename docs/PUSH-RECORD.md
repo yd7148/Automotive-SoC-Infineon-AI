@@ -91,7 +91,7 @@ gh auth setup-git
 | 修改 | `Class04-2026-12-13.docx`（12-13 下午增補版，559 段：Kit-19／20、HTTPS、`server.py`）、Class04／05 兩份 README、根 `README.md`、`docs/COURSE-MAP.md`、`docs/REPO-ANALYSIS.md`（新增 6.5 節）、`docs/VIDEO-INDEX.md`（RSS 複驗：新增 Class04 存檔 `-NZW7gCwP8Y`、Class05 直播 `IHSoea5vZGY`）、`course-timeline.svg`、`repo-structure.svg`、`video-map.svg` |
 | 播放清單整合 | `PLQQS_pMMWPng` 12-20 RSS 實測：2 部公開可播（`L5U1AweIKVA`、`-NZW7gCwP8Y`） |
 | 排除／遮蔽 | `~$ass05-2026-12-20.docx` Word 鎖定檔排除；`day4.md` 憑證遮蔽（DOCX 本體經掃描不含憑證文字，內嵌截圖仍為原始畫面，見 Class04 README 安全註記） |
-| YT 回填 | 說明欄文案已備於 `docs/YT-DESCRIPTIONS.md`；實際貼上（自有 3 支改說明欄、Powen 5 支留言回覆）待留五針帳號登入後執行，狀態回填該檔第 3 節 |
+| YT 回填 | 文案備於 `docs/YT-DESCRIPTIONS.md`（8 集）；2026-12-20 以留五針帳號實際執行：自有 3 支說明欄已儲存並公開複驗，Powen 4 支留言已送出（公開頁疑待頻道主審核，不重複送出），Class05 直播 upcoming 待結束後補留言；明細見該檔第 3 節 |
 
 ---
 
@@ -174,6 +174,16 @@ git push origin main
 - **內容查證**：Class04 DOCX 以 `word/document.xml` 逐段比對 Class03 DOCX（529 → 546 段，只增不減），新增為 `@2026-12-13-Class04` 段落：直播 `kY3t5c0mj9I`、Kit-17 USB HID 滑鼠、Kit-18 USB HID 錄音、cm33_s → cm33_ns → cm55 順序與官方錄音範例；影片標題以 YouTube oEmbed 實測（`202611213-infineon-day4`，Powen Ko）。
 - **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `1e287f7`（＋本紀錄提交）為準。
 
+### 第六次推送（Class05 與 Class04 補齊＋YT 回填）
+
+- **內容提交**：`d92f888e171507f786a9f2160422b7c573f73f0a`，推送輸出 `0971de1..d92f888  main -> main`（fast-forward）。
+- **同步檢驗**：本機／遠端 HEAD 皆為 `d92f888`，工作區 clean；`git ls-tree -r --name-only origin/main` 回傳 **368 檔**（327,293,572 bytes，312.1 MiB），其中 `docs/img/*.svg` 13 張、Mermaid 區塊 25 個、`.md` 24 份；單檔最大 42.62 MB；排除檢查（`.metadata`／`build/`／`~$`／`desktop.ini`）為空；入庫前憑證掃描 0 命中。
+- **Raw 抽驗**：`Class05-2026-12-20/README.md`、`docs/YT-DESCRIPTIONS.md`、`docs/img/class04-wifi-ble-flow.svg` 已由 GitHub Raw 實際抓取（皆 HTTP 200）。
+- **內容查證**：Class05 DOCX 逐段比對（559 → 568 段，只增不減，新增 `@2026-12-20-Class05` 章首與直播 `IHSoea5vZGY`）；Class04 DOCX 下午增補版（559 段，含 Kit-19／20、HTTPS、`server.py`）；`day4.md` 遮蔽教室 WiFi 憑證與範例 EC 私鑰後入庫，DOCX 本體經 XML 掃描不含憑證文字。
+- **播放清單整合**：`PLQQS_pMMWPng` 12-20 RSS 實測 2 部公開可播（`L5U1AweIKVA`、`-NZW7gCwP8Y`），已同步更新 README、`COURSE-MAP`、`VIDEO-INDEX` 與三張總覽 SVG。
+- **YT 說明欄回填（2026-12-20）**：以留五針帳號執行——自有 3 支（`L5U1AweIKVA`、`zKocrNGLTTI`、`-NZW7gCwP8Y`）說明欄已儲存並以公開頁 `shortDescription` 複驗含 GitHub 區塊；Powen Ko 4 支留言已送出（公開頁暫未顯示，疑待頻道主審核，不重複送出）；Class05 `IHSoea5vZGY` 為 upcoming 無留言框，待直播結束補留言。明細見 [YT-DESCRIPTIONS.md](YT-DESCRIPTIONS.md) 第 3 節。
+- **本檔更新**：推送後回填驗證數據，為緊接其後的文字提交；實際部署內容以上面 `d92f888`（＋本紀錄提交）為準。
+
 ---
 
 ## 7. 注意事項
@@ -184,4 +194,4 @@ git push origin main
 
 ---
 
-*最後更新：2026-12-13（完成第五次推送與完成後檢驗：362 檔／300.8 MiB、本機／遠端 HEAD 一致、Class04 USB HID 與 `day3.md` 已解析入庫）*
+*最後更新：2026-12-20（完成第六次推送與完成後檢驗：368 檔／312.1 MiB、本機／遠端 HEAD 一致、Class05 與 Class04 WiFi／BLE 已入庫、播放清單 RSS 整合、YT 說明欄回填 3 支完成＋4 支留言送出）*

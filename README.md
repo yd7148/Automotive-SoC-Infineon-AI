@@ -327,7 +327,7 @@ flowchart TB
 ```
 
 - **分支策略**：單一 `main` 分支，線性提交；本次（2026-12-20）為第六次教材推送，新增 Class05、`day4.md` 與 YT 說明欄對照文件。
-- **入庫規模**：約 **368 檔／約 302 MiB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案、完整 MTB 專案原始碼、Class04／05 累積筆記、影片索引、USB HID 與 WiFi／BLE 解析；實際值以 [PUSH-RECORD](docs/PUSH-RECORD.md) 驗證節為準）。
+- **入庫規模**：約 **368 檔／約 312 MiB**（教材含 3 份 40.64 MB 安裝檔、六份 RAR 專案、完整 MTB 專案原始碼、Class04／05 累積筆記、影片索引、USB HID 與 WiFi／BLE 解析；實際值以 [PUSH-RECORD](docs/PUSH-RECORD.md) 驗證節為準）。
 - **排除項目**：Eclipse／EBWebView `.metadata/`（含 Cookies／Login Data）、Word 鎖定與暫存檔、`desktop.ini`、Python 快取，以及 `code/vs_code_02_led/build/` 內 1,704 個可重建產物（約 51 MB）。
 - **大型檔案**：單檔最大 40.64 MB < GitHub 100 MB 硬上限，未使用 Git LFS。
 - **授權**：本機無 Git／gh，使用 MinGit 可攜版＋GitHub Device Flow；詳見 [docs/PUSH-RECORD.md](docs/PUSH-RECORD.md)。
